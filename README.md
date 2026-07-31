@@ -6,6 +6,7 @@
 
 - 最新试卷（二）：https://lihao95808.github.io/exam-question-27/
 - 往期试卷（一）：https://lihao95808.github.io/exam-question-27/papers/set-a/
+- 杜彦德 13 天大扫除计划：https://lihao95808.github.io/exam-question-27/cleaning-plan/
 
 ## 本地预览
 

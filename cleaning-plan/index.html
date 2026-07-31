@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1f5f54">
+  <meta name="description" content="杜彦德小朋友从2026年7月31日开始的13天家庭大扫除计划。">
+  <title>杜彦德的 13 天大扫除计划</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #17302b;
+      --muted: #66756f;
+      --cream: #f7f2e8;
+      --paper: #fffdf8;
+      --green: #1f5f54;
+      --green-soft: #dfeee8;
+      --orange: #d66c35;
+      --yellow: #f4c86a;
+      --line: #d8ddd7;
+      --shadow: 0 18px 50px rgba(31, 68, 58, .12);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 8% 4%, rgba(244, 200, 106, .34), transparent 26rem),
+        linear-gradient(180deg, #f8f4eb 0, #edf4ef 100%);
+      font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+      line-height: 1.65;
+    }
+
+    button, input { font: inherit; }
+    .wrap { width: min(1120px, calc(100% - 32px)); margin: 0 auto; }
+
+    header { padding: 62px 0 42px; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 14px;
+      padding: 6px 11px;
+      color: var(--green);
+      background: rgba(255,255,255,.72);
+      border: 1px solid rgba(31,95,84,.16);
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: .08em;
+    }
+    h1 {
+      max-width: 760px;
+      margin: 0;
+      font-family: "STKaiti", "KaiTi", serif;
+      font-size: clamp(40px, 7vw, 76px);
+      line-height: 1.05;
+      letter-spacing: -.03em;
+    }
+    h1 span { color: var(--orange); }
+    .lead {
+      max-width: 760px;
+      margin: 22px 0 0;
+      color: #4d615a;
+      font-size: clamp(17px, 2.3vw, 21px);
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 30px;
+    }
+    .stat {
+      padding: 16px;
+      background: rgba(255,255,255,.74);
+      border: 1px solid rgba(31,95,84,.13);
+      border-radius: 16px;
+    }
+    .stat b { display: block; color: var(--green); font-size: 24px; line-height: 1.2; }
+    .stat span { color: var(--muted); font-size: 13px; }
+
+    .notice {
+      display: grid;
+      grid-template-columns: 42px 1fr;
+      gap: 14px;
+      margin-bottom: 24px;
+      padding: 20px;
+      background: #fff8e7;
+      border: 1px solid #efd28d;
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+    }
+    .notice-icon {
+      display: grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      background: var(--yellow);
+      border-radius: 50%;
+      font-weight: 900;
+    }
+    .notice h2 { margin: 0 0 5px; font-size: 18px; }
+    .notice p { margin: 0; color: #6e5b2e; }
+
+    .toolbar {
+      position: sticky;
+      top: 10px;
+      z-index: 5;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin: 0 0 22px;
+      padding: 12px 14px;
+      background: rgba(255,253,248,.9);
+      border: 1px solid rgba(31,95,84,.14);
+      border-radius: 16px;
+      box-shadow: 0 8px 30px rgba(31,68,58,.1);
+      backdrop-filter: blur(10px);
+    }
+    .progress { flex: 1; }
+    .progress-copy {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 5px;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .track { height: 8px; overflow: hidden; background: #dfe6e1; border-radius: 99px; }
+    .bar { width: 0; height: 100%; background: var(--orange); transition: width .25s ease; }
+    .print {
+      min-height: 42px;
+      padding: 0 16px;
+      color: white;
+      background: var(--green);
+      border: 0;
+      border-radius: 12px;
+      cursor: pointer;
+      font-weight: 800;
+    }
+
+    .phase {
+      display: grid;
+      grid-template-columns: 92px minmax(0, 1fr);
+      gap: 18px;
+      margin-bottom: 20px;
+      padding: 22px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      box-shadow: var(--shadow);
+    }
+    .days {
+      color: var(--green);
+      text-align: center;
+      font-weight: 900;
+    }
+    .days strong {
+      display: block;
+      font-family: Georgia, serif;
+      font-size: 34px;
+      line-height: 1;
+    }
+    .days span { font-size: 12px; }
+    .phase-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 5px 14px;
+      padding-bottom: 12px;
+      border-bottom: 1px dashed var(--line);
+    }
+    .phase h2 { margin: 0; font-size: 24px; }
+    .date { color: var(--orange); font-size: 14px; font-weight: 800; }
+    .focus { margin: 10px 0 16px; color: var(--muted); }
+    .day-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .day-card {
+      padding: 15px;
+      background: #f7faf7;
+      border: 1px solid #e2e8e3;
+      border-radius: 15px;
+    }
+    .day-card h3 { margin: 0 0 10px; color: var(--green); font-size: 15px; }
+    .tasks { display: grid; gap: 9px; }
+    label {
+      display: grid;
+      grid-template-columns: 20px 1fr;
+      gap: 9px;
+      align-items: start;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      margin: 3px 0 0;
+      accent-color: var(--orange);
+    }
+    label:has(input:checked) span { color: #8b9691; text-decoration: line-through; }
+
+    .rules {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin: 36px 0 56px;
+    }
+    .rule {
+      padding: 20px;
+      background: var(--green);
+      color: white;
+      border-radius: 18px;
+    }
+    .rule:nth-child(2) { background: #bd5d31; }
+    .rule:nth-child(3) { background: #52665f; }
+    .rule h2 { margin: 0 0 8px; font-size: 18px; }
+    .rule p { margin: 0; color: rgba(255,255,255,.82); font-size: 14px; }
+    footer { padding: 22px 0 40px; color: var(--muted); text-align: center; font-size: 13px; }
+
+    @media (max-width: 720px) {
+      header { padding-top: 40px; }
+      .stats { grid-template-columns: repeat(2, 1fr); }
+      .phase { grid-template-columns: 1fr; padding: 18px; }
+      .days { text-align: left; }
+      .days strong { display: inline; margin-right: 6px; font-size: 26px; }
+      .day-grid, .rules { grid-template-columns: 1fr; }
+      .toolbar { top: 4px; }
+      .print { padding: 0 12px; }
+    }
+
+    @media print {
+      body { background: white; font-size: 10pt; }
+      header { padding: 10mm 0 6mm; }
+      h1 { font-size: 32pt; }
+      .wrap { width: 100%; }
+      .toolbar, footer { display: none; }
+      .stats { grid-template-columns: repeat(4, 1fr); }
+      .phase { break-inside: avoid; box-shadow: none; padding: 12px; margin-bottom: 10px; }
+      .day-card { padding: 10px; }
+      .rules { break-inside: avoid; margin: 18px 0 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p class="eyebrow">2026 暑期劳动行动 · 从今天开始</p>
+      <h1>杜彦德的 <span>13 天</span><br>大扫除计划</h1>
+      <p class="lead">一天只攻一小块，先从上到下除尘，再清洗、整理、归位。做彻底，也要做安全。</p>
+      <div class="stats" aria-label="计划概览">
+        <div class="stat"><b>13 天</b><span>7月31日—8月12日</span></div>
+        <div class="stat"><b>6 个区域</b><span>逐间完成，不来回返工</span></div>
+        <div class="stat"><b>2–3 小时</b><span>每天建议劳动时长</span></div>
+        <div class="stat"><b>30 分钟</b><span>每轮后休息、补水</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <aside class="notice">
+      <div class="notice-icon">!</div>
+      <div>
+        <h2>小朋友安全线：危险步骤必须由大人负责或全程陪同</h2>
+        <p>登高、搬重物、拆窗纱、接触插座和强力清洁剂不得独自完成。戴手套、口罩并开窗；任何清洁剂都不要混用。钢丝球只用于大人确认可刷的耐磨硬表面，木器、漆面、玻璃、皮革、不锈钢和家电表面改用微湿软布＋中性清洁剂。</p>
+      </div>
+    </aside>
+
+    <div class="toolbar">
+      <div class="progress">
+        <div class="progress-copy"><span>完成进度</span><span id="progressText">0 / 0</span></div>
+        <div class="track" aria-hidden="true"><div class="bar" id="progressBar"></div></div>
+      </div>
+      <button class="print" type="button" onclick="window.print()">打印计划</button>
+    </div>
+
+    <section id="plan" aria-label="十三天清洁安排"></section>
+
+    <section class="rules" aria-label="执行规则">
+      <article class="rule">
+        <h2>固定顺序</h2>
+        <p>先断电与收纳，再天花板、墙面、家具、地面；灰尘永远从高处往低处落，最后拖地。</p>
+      </article>
+      <article class="rule">
+        <h2>四分处理法</h2>
+        <p>每件物品只进“保留、换房、变卖、丢弃”四区。变卖物拍照标价，7天未上架或30天未售出再决定捐赠。</p>
+      </article>
+      <article class="rule">
+        <h2>每日验收</h2>
+        <p>目测无蜘蛛网与浮灰，手摸常用表面不粘不灰，地面无毛发，物品有固定位置，垃圾当天带走。</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>给杜彦德：认真劳动，也认真休息。完成一项，就骄傲地打一个勾。</footer>
+
+  <script>
+    const phases = [
+      {
+        n: "01", room: "房间", date: "7月31日—8月1日", focus: "先清空和除尘，再处理床品、家具与地面。",
+        days: [
+          ["第1天｜高处与清空", ["开窗，戴口罩和手套；床面用旧床单遮住", "大人协助，用长柄掸从天花板四角到墙边打掉蜘蛛网、扬尘", "擦灯罩、空调外壳、门框顶部、窗帘杆和衣柜顶", "抽屉和衣柜逐格清空；分为保留、换房、变卖、丢弃", "不常用物品拍照、写状态和价格，装入“待变卖箱”", "吸走床底、柜后、踢脚线和墙角积灰"]],
+          ["第2天｜清洗与归位", ["床单、被套、枕套分类洗晒；床垫吸尘、翻面并通风", "窗帘可拆则按洗标清洗；不可拆则吸尘并擦窗台、窗槽", "桌椅、柜门和床架先除尘，再用软布＋中性清洁剂擦净", "清洁开关面板与插座外沿：先断电，只用微干布，不让液体流入", "地面先吸尘后拖洗，重点处理床底、门后和柜脚犄角旮旯", "物品分类归位、贴标签；垃圾与变卖箱当天移出房间"]]
+      },
+      {
+        n: "02", room: "厨房", date: "8月2日—8月3日", focus: "重油污区域＋冰箱自然化冻；第3天晚上开始化冻，第4天为冰箱清洗单独预留2–3小时。",
+        days: [
+          ["第3天｜上半区＋冰箱化冻", ["切断灶具和小家电电源，开窗，台面食物全部收起", "清除天花板角落蜘蛛网，擦灯具、吊柜顶和油烟机外壳", "过期、受潮和无标签食品丢弃；同类食品按保质期前后排", "吊柜逐格清空，内壁用软布清洁，餐具干燥后再归位", "晚饭后把冷冻食物转入保温箱＋冰袋，易腐食品尽量提前吃掉或妥善冷藏", "冰箱拔掉电源、打开箱门，在底部和周围铺厚毛巾与接水盘，自然化冻一夜；绝不用刀撬冰或开水猛冲"]],
+          ["第4天｜冰箱清洗＋下半区", ["为冰箱单独留2–3小时：先确认冰层已自然融化，及时更换湿毛巾、防止地面积水", "取出层板和抽屉，恢复至室温后用温水＋中性清洁剂清洗，避免冷热骤变造成开裂", "冰箱内壁、门封条褶皱和排水孔用软布、软刷清洁；不把水灌入电气部件", "清水复擦并彻底擦干，装回层板；通电稳定降温后再放回食物，生熟分层并标注日期", "大人处理灶台、炉架和油烟机可拆滤网；耐磨瓷砖按说明除油，钢丝球仅用于确认可刷的表面", "擦橱柜、小家电外壳和把手，刷洗水槽、下水口与垃圾桶；清空地柜，最后从里向外拖地"]]
+      },
+      {
+        n: "03", room: "洗手间", date: "8月4日—8月5日", focus: "干湿分区，洁厕工具与其他区域工具分开。",
+        days: [
+          ["第5天｜高处与收纳", ["开排风、戴手套口罩；清空台面，药品与洗护用品查保质期", "用长柄工具清蜘蛛网，擦排风口、灯罩、镜柜顶和门框顶", "大人协助清洁墙砖、水垢和霉点；保持通风，不混用药剂", "浴巾、地垫、浴帘按洗标拆洗并彻底晒干", "柜内分区：每天用、备用、待丢弃；闲置器具进入变卖或捐赠箱", "清理地漏毛发，刷洗洗手池溢水口、龙头根部和台盆底部"]],
+          ["第6天｜马桶与死角", ["戴专用手套，用马桶刷清洁内壁、出水孔和水线，刷后冲净晾干", "用专用抹布擦马桶盖、铰链、按钮、底座与地面接缝", "刷淋浴房轨道、门后、管道背面、柜脚和墙角犄角旮旯", "镜面用玻璃布擦到无水印；五金件软布擦干，避免钢丝球划伤", "地面由内向外刷洗、冲净、刮水；地漏盖归位", "洁厕刷和抹布单独清洗晾干，最后洗手并更换衣物"]]
+      },
+      {
+        n: "04", room: "客厅", date: "8月6日—8月7日", focus: "重点处理沙发套、公共杂物和大型家具后方。",
+        days: [
+          ["第7天｜高处与布艺", ["遮盖电视和插座，大人协助清理天花板、吊灯与墙角蜘蛛网", "擦空调外壳、窗帘杆、门框、展示柜顶和画框顶部", "窗帘与沙发可拆洗布套先看洗标，再分类洗涤、自然晾干", "沙发垫逐个吸尘，缝隙用窄吸头处理；不可水洗面料只做标示允许的清洁", "茶几、电视柜和边柜全部清空，遥控器、电线、玩具分类", "旧书、重复用品和长期闲置小家电进入变卖、捐赠或回收区"]],
+          ["第8天｜家具与地面", ["电视和家电断电后用微纤维布擦，屏幕只用屏幕专用方法", "木质、漆面、玻璃家具用软布；不使用钢丝球和强力除油喷雾", "擦家具腿、沙发底、电视柜后、踢脚线、门后和插座外沿", "大人挪动可安全移动的家具，吸净后方灰团、毛发和小物件", "地毯正反吸尘并按材质除渍；硬地面先吸后拖", "沙发套完全干燥后装回，电线理顺，公共物品贴好归位标签"]]
+      },
+      {
+        n: "05", room: "团团房", date: "8月8日—8月9日", focus: "玩具、衣物、学习用品一次减量并建立固定位置。",
+        days: [
+          ["第9天｜高处与筛选", ["遮住床铺，清天花板蜘蛛网，擦灯、空调、柜顶、窗帘杆和门框", "玩具全部集中：常玩、收藏、坏损、变卖/捐赠四类", "检查电池玩具，漏液或破损电池交大人按规定回收", "衣物试穿分类；不合身但完好的清洗后变卖或捐赠", "书本和学习用品按学科、频率整理，干涸笔和废纸分类回收", "床底、柜后、玩具箱内部和所有墙角彻底吸尘"]],
+          ["第10天｜清洗与布置", ["床上用品、可洗玩偶套和窗帘按洗标分类洗晒", "塑料玩具用适合材质的方法擦净晾干；电子玩具只擦外壳", "书桌、衣柜、床架和收纳箱先除尘，再用软布清洁", "窗台、窗槽、踢脚线、柜脚和门后细刷细擦", "先吸尘后拖地；地面完全干后再铺地垫、放回玩具", "按“每天用的低处放、偶尔用的高处放”归位并贴图文标签"]]
+      },
+      {
+        n: "06", room: "爷爷房", date: "8月10日—8月12日", focus: "多留一天，尊重爷爷决定；药品、证件与纪念物不得擅自处理。",
+        days: [
+          ["第11天｜沟通与高处", ["先请爷爷确认哪些物品不能动，准备“待爷爷决定”专箱", "遮住床面，大人协助清天花板蜘蛛网、扬尘和灯具表面", "擦空调、衣柜顶、门窗框、窗帘杆和画框；全程开窗通风", "药品只核对日期并交爷爷或大人处理，不自行丢弃或混放", "证件、存折、现金、钥匙和纪念物原位整理，绝不拍照上网", "轻轻吸净床底、柜后、暖气/管道周围和墙角积灰"]],
+          ["第12天｜床品与家具", ["床单、被套、枕套按爷爷习惯拆洗；被褥通风晾晒", "床垫吸尘并由大人协助翻转，检查床架是否松动或有尖角", "家具表面先辨材质，再用软布＋中性清洁剂；不盲用钢丝球", "擦常摸的床头、扶手、开关、门把手和遥控器，避免液体渗入", "衣柜逐层整理，保留常穿衣物在容易拿取的高度", "不常用物品先征得爷爷同意，再决定保留、变卖、捐赠或丢弃"]],
+          ["第13天｜死角与验收", ["清洁窗台、窗槽、踢脚线、门后、柜脚和床头缝隙", "大人协助移动轻型家具，吸净后方灰尘后放回并保证通道宽敞", "地面先吸尘后拖洗，保持无水渍、防滑，夜间路线不放杂物", "床品完全干燥后铺好，常用物、眼镜、水杯放在顺手且稳固处", "陪爷爷逐件验收，按他的习惯微调物品位置", "全屋工具清洗晾干，变卖物统一上架，垃圾和回收物当天清走"]]
+      }
+    ];
+
+    const plan = document.querySelector("#plan");
+    let item = 0;
+    phases.forEach((phase) => {
+      const article = document.createElement("article");
+      article.className = "phase";
+      const cards = phase.days.map((day) => {
+        const tasks = day[1].map((task) => {
+          const id = `task-${item++}`;
+          return `<label><input type="checkbox" id="${id}"><span>${task}</span></label>`;
+        }).join("");
+        return `<div class="day-card"><h3>${day[0]}</h3><div class="tasks">${tasks}</div></div>`;
+      }).join("");
+      article.innerHTML = `
+        <div class="days"><strong>${phase.n}</strong><span>区域</span></div>
+        <div>
+          <div class="phase-head"><h2>${phase.room}</h2><span class="date">${phase.date}</span></div>
+          <p class="focus">${phase.focus}</p>
+          <div class="day-grid">${cards}</div>
+        </div>`;
+      plan.appendChild(article);
+    });
+
+    const checks = [...document.querySelectorAll('input[type="checkbox"]')];
+    const progressText = document.querySelector("#progressText");
+    const progressBar = document.querySelector("#progressBar");
+    const saved = JSON.parse(localStorage.getItem("duyande-cleaning-plan") || "{}");
+    checks.forEach((box) => {
+      box.checked = Boolean(saved[box.id]);
+      box.addEventListener("change", update);
+    });
+
+    function update() {
+      const state = {};
+      let done = 0;
+      checks.forEach((box) => {
+        state[box.id] = box.checked;
+        if (box.checked) done++;
+      });
+      localStorage.setItem("duyande-cleaning-plan", JSON.stringify(state));
+      progressText.textContent = `${done} / ${checks.length}`;
+      progressBar.style.width = `${checks.length ? done / checks.length * 100 : 0}%`;
+    }
+    update();
+  </script>
+</body>
+</html>
