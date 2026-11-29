@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="208" viewBox="0 0 248 208">
+  <g fill="none" stroke="#242b28" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 123 25.38338 L 32 183 L 214 183 L 123 25.38338"/>
+    <path d="M 32 183 L 146.66 66.3637"/>
+    <path d="M 214 183 L 55.66 142.01968"/>
+    <path d="M 47.98069 162.72063 L 41.57211 159.02063"/>
+    <path d="M 132.57211 49.36275 L 138.98069 45.66275"/>
+    <path d="M 188.4472 179.3 L 188.4472 186.7"/>
+  </g>
+  <g fill="#242b28">
+    <circle cx="55.66" cy="142.01968" r="1.95"/>
+    <circle cx="146.66" cy="66.3637" r="1.95"/>
+    <circle cx="166.68" cy="183" r="1.95"/>
+  </g>
+  <g fill="#161c18" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="2.7" stroke-linejoin="round">
+    <text x="123" y="17.38338">A</text>
+    <text x="23" y="193">B</text>
+    <text x="223" y="193">C</text>
+    <text x="43.66" y="145.01968">P</text>
+    <text x="158.66" y="68.3637">Q</text>
+    <text x="166.68" y="203">R</text>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="168" viewBox="0 0 248 168">
+  <g fill="none" stroke="#242b28" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 24 141 L 99 141 L 224 141"/>
+    <path d="M 24 141 L 86.5 32.74682 L 99 141 L 186.5 76.04809 L 224 141"/>
+  </g>
+  <g fill="#242b28">
+    <circle cx="99" cy="141" r="1.95"/>
+  </g>
+  <g fill="#161c18" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic" text-anchor="middle" paint-order="stroke" stroke="white" stroke-width="2.7" stroke-linejoin="round">
+    <text x="20" y="160">D</text>
+    <text x="99" y="160">A</text>
+    <text x="228" y="160">E</text>
+    <text x="84.5" y="25.74682">B</text>
+    <text x="190.5" y="69.04809">C</text>
+  </g>
+</svg>

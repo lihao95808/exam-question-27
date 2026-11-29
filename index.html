@@ -73,6 +73,16 @@
       color: var(--accent);
     }
 
+    .paper-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .toolbar .print-button {
+      flex-shrink: 0;
+    }
+
     .print-button {
       appearance: none;
       background: var(--accent);
@@ -583,7 +593,10 @@
 <body>
   <div class="toolbar" aria-label="页面操作">
     <div class="toolbar-inner">
-      <a class="archive-link" href="papers/set-a/">往期试卷（一）</a>
+      <nav class="paper-links" aria-label="其他试卷">
+        <a class="archive-link" href="papers/set-a/">往期试卷（一）</a>
+        <a class="archive-link" href="papers/grade8-midterm-geometry/">八上期中几何专项</a>
+      </nav>
       <button class="print-button" type="button" onclick="window.print()" title="打印当前试卷">打印试卷</button>
     </div>
   </div>

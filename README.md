@@ -1,10 +1,11 @@
-# 七年级下册数学期末考试卷网页
+# 初中数学试卷网页
 
-本仓库公开展示武汉市硚口区七年级下学期数学期末模拟试卷。页面适合电脑、手机浏览和A4打印，公开文件仅包含学生作答所需的题面、图形与作答区域。
+本仓库公开展示七年级下学期数学期末模拟试卷和八年级上学期数学期中几何专项卷。试卷支持电脑、手机浏览和 A4 打印。
 
 ## 在线访问
 
-- 最新试卷（二）：https://lihao95808.github.io/exam-question-27/
+- [八年级上学期期中几何综合题（第 23、24 题，22 分）](https://lihao95808.github.io/exam-question-27/papers/grade8-midterm-geometry/)
+- 七年级下学期期末试卷（二）：https://lihao95808.github.io/exam-question-27/
 - 往期试卷（一）：https://lihao95808.github.io/exam-question-27/papers/set-a/
 - 杜彦德 13 天大扫除计划：https://lihao95808.github.io/exam-question-27/cleaning-plan/
 
