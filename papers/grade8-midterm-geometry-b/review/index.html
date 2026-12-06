@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="八年级上学期数学期中几何综合题（二）考后讲评。含分项得分、几何证明与订正。">
+  <title>考后讲评 · 期中几何综合题（二）</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #202925;
+      --green: #235b50;
+      --muted: #53635b;
+      --line: #d2dcd5;
+      --tint: #f1f5f2;
+      --sans: "Microsoft YaHei","PingFang SC",sans-serif;
+      --serif: "Noto Serif SC","Songti SC","SimSun",serif;
+    }
+    * { box-sizing: border-box; }
+    html { background: #edf0ed; }
+    body { margin: 0; color: var(--ink); font: 17px/1.83 var(--serif); }
+    a { color: var(--green); text-underline-offset: .22em; }
+    a:hover { text-decoration-thickness: 2px; }
+    :focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+    .tools, main { width: min(100%, 900px); margin-inline: auto; }
+    .tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 14px 0; font: 14px/1.5 var(--sans); }
+    .tools button { margin-left: auto; padding: 8px 16px; border: 1px solid var(--green); border-radius: 4px; color: white; background: var(--green); font: inherit; cursor: pointer; }
+    main { margin-bottom: 42px; padding: 38px 58px 48px; border-top: 5px solid var(--green); background: white; box-shadow: 0 2px 14px #22352a12; }
+    header { padding-bottom: 20px; border-bottom: 2px solid var(--ink); }
+    .term { margin: 0; color: var(--green); font: 15px/1.6 var(--sans); letter-spacing: .06em; }
+    h1 { margin: 5px 0 0; font-size: clamp(32px,4vw,44px); line-height: 1.4; letter-spacing: .04em; }
+    .contents { margin-top: 15px; }
+    .contents ol { display: flex; flex-wrap: wrap; gap: 6px 24px; margin: 0; padding: 0; list-style: none; }
+    .contents a { font: 14px/1.55 var(--sans); }
+    section { margin-top: 32px; scroll-margin-top: 16px; }
+    h2 { margin: 0 0 9px; padding-bottom: 7px; border-bottom: 1px solid var(--line); font-size: clamp(23px,3vw,28px); line-height: 1.48; }
+    .intro { margin: 0 0 17px; color: var(--muted); font: 15px/1.75 var(--sans); }
+    .block { margin: 18px 0 0; }
+    .block::after { content: ""; display: block; clear: both; }
+    h3 { margin: 0 0 5px; color: var(--green); font: 600 18px/1.65 var(--sans); }
+    .block p { margin: 5px 0; overflow-wrap: anywhere; }
+    table { border-collapse: collapse; width: 100%; margin: 12px 0; text-align: left; font: 15px/1.65 var(--sans); }
+    th, td { padding: 8px 10px; border: 1px solid #bdcac1; vertical-align: top; overflow-wrap: anywhere; }
+    th { color: var(--green); background: var(--tint); }
+    tbody th { color: var(--ink); font-weight: normal; background: #fafbf9; }
+    .scores th:first-child, .scores td:nth-child(2) { white-space: nowrap; }
+    .scores td:nth-child(2), .scores thead th:nth-child(2) { text-align: center; }
+    figure { float: right; width: 200px; margin: 3px 0 12px 22px; padding: 8px; text-align: center; border: 1px solid var(--line); }
+    figure img { display: block; width: 100%; height: auto; max-height: 175px; }
+    figcaption { margin-top: 4px; color: var(--muted); font: 12px/1.5 var(--sans); }
+    @media (max-width: 940px) {
+      .tools { padding: 10px 16px; }
+      main { margin-bottom: 0; padding: 26px clamp(16px,5vw,46px) 36px; }
+    }
+    @media (max-width: 640px) {
+      body { font-size: 16px; }
+      section { margin-top: 25px; }
+      table { font-size: 14px; }
+      th, td { padding: 6px; }
+      figure { float: none; width: min(100%, 210px); margin: 9px auto 12px; }
+    }
+    @page { size: A4; margin: 15mm 16mm; }
+    @media print {
+      html { background: white; }
+      body { color: black; font-size: 11.5pt; line-height: 1.55; }
+      .tools, .contents { display: none; }
+      main { width: auto; max-width: none; border: 0; margin: 0; padding: 0; box-shadow: none; }
+      header { padding-bottom: 2.5mm; }
+      .term { font-size: 10pt; }
+      h1 { margin-top: 0; font-size: 23pt; }
+      section { margin-top: 4mm; }
+      section+section { break-before: page; margin-top: 0; }
+      h2, h3 { break-after: avoid; }
+      h2 { font-size: 16pt; margin-bottom: 1.8mm; padding-bottom: 1.5mm; }
+      h3 { font-size: 12pt; margin-bottom: 1mm; }
+      .intro { margin: 0 0 2mm; color: #37453c; font-size: 10.5pt; }
+      .block { margin-top: 3mm; }
+      .block p { margin: 1.2mm 0; widows: 2; orphans: 2; }
+      table { margin: 2mm 0; font-size: 9.8pt; }
+      th, td { padding: 1mm 1.8mm; }
+      thead { display: table-header-group; }
+      tr, figure { break-inside: avoid; }
+      figure { width: 39mm; margin: 1mm 0 2mm 3.5mm; padding: 1mm; }
+      figure img { max-height: 31mm; }
+      figcaption { margin-top: .5mm; font-size: 8.5pt; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="tools" aria-label="讲评操作">
+    <a href="../">返回本套试卷</a><a href="../../../">试卷首页</a>
+    <button type="button" onclick="window.print()">打印讲评</button>
+  </nav>
+  <main>
+    <header>
+      <p class="term">八年级上学期数学 · 期中几何综合题（二）</p>
+      <h1>考后讲评</h1>
+    </header>
+    <nav class="contents" aria-label="讲评目录">
+      <ol>
+        <li><a href="#scores">分项得分</a></li>
+        <li><a href="#question-23">第 23 题详解</a></li>
+        <li><a href="#question-24">第 24 题详解</a></li>
+        <li><a href="#practice">订正计划</a></li>
+      </ol>
+    </nav>
+    <section aria-labelledby="scores">
+      <h2 id="scores">批阅结果与失分诊断</h2>
+      <p class="intro">八年级期中几何平行卷（二）　11 / 22 分。第 23 题 5 / 10，第 24 题 6 / 12。评分依据为本卷逐问细则及两张答卷中可辨认的最终作答。</p>
+      <div class="block">
+        <h3 id="scores-part-1">六问怎样给分</h3>
+        <table class="scores" aria-labelledby="scores-part-1">
+          <thead><tr><th scope="col">小问</th><th scope="col">得分</th><th scope="col">卷面证据与扣分依据</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">23（1）</th><td>2/2</td><td>用 SAS 证明 △ECB≌△DBA，写出 ∠BAD＝∠CBE。边、夹角和顶点顺序正确。</td></tr>
+            <tr><th scope="row">23（2）</th><td>3/4</td><td>补证第三组三角形对应关系（1）；断言内三角形三角相等，缺转换依据（0）；XZ＝8（1），周长＝24（1）。</td></tr>
+            <tr><th scope="row">23（3）</th><td>0/4</td><td>只见“解”，没有比值。本问直接写对结果即可得 4 分。</td></tr>
+            <tr><th scope="row">24（1）</th><td>2/2</td><td>求得 AB＝7，并写出 △ABC 的周长为 21。原题允许直接写结果。</td></tr>
+            <tr><th scope="row">24（2）</th><td>4/4</td><td>两组角对应正确（各 1），△BAD≌△ACE 及对应边正确（1），利用中点推出 BD＋CE＝2AM（1）。</td></tr>
+            <tr><th scope="row">24（3）</th><td>0/6</td><td>两张答卷中均未见此问的判断或证明。</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="block">
+        <h3 id="scores-part-2">卷面能确认的个人技能</h3>
+        <p>四个有实质作答的小问拿到 11/12。第 24（2）问独立写对了角、全等顺序、对应边和中点换算，说明常见全等证明及其后的运算已经能落实在卷面上。</p>
+        <p>最明确的短板是检查证明中间有没有跳步。连续两套卷的第 23（2）问都已找到全等，却都少写了从外层三角形的角到内层目标角的理由。这是比“几何不扎实”更具体、也更容易纠正的问题。</p>
+        <p>两道末问合计占 10 分，没有留下足以判断思路的作答。需要实测的两项技能是：看到线段比能否自己选面积法；看到逆命题能否先写一条由题设推出的等角。仅凭空白，无法判定是知识、方法选择还是时间分配出了问题。</p>
+      </div>
+    </section>
+    <section aria-labelledby="question-23">
+      <h2 id="question-23">第 23 题　从全等走到交点与比例</h2>
+      <p class="intro">本题 5/10 分。优先拿回第（2）问漏掉的 1 分，再解决第（3）问的 4 分。</p>
+      <div class="block">
+        <h3 id="question-23-part-1">（1）证明对应角　2 分</h3>
+        <p>AB＝BC，BD＝CE，∠ABD＝∠BCE＝60°。由 SAS 得 △ABD≌△BCE，故 ∠BAD＝∠CBE。列对条件 1 分，证明全等并写出对应角 1 分。学生调换三角形书写顺序，顶点仍一一匹配，给满分。</p>
+      </div>
+      <div class="block">
+        <h3 id="question-23-part-2">（2）判断形状并求周长　4 分</h3>
+        <figure><img src="../23-2.svg" alt="AD、BE、CF 两两相交，X 在 AD 与 BE 的交点，Y 在 BE 与 CF 的交点，Z 在 CF 与 AD 的交点。"><figcaption>第 23 题 · 图 2</figcaption></figure>
+        <p>第一步，沿用上问并同理得到 △ABD≌△BCE≌△CAF（1 分）。此时已经得到大三角形里的对应角，还要把它们用到交点 X、Y、Z。</p>
+        <p>第二步，单独看 △BDX。∠DBX＝∠CBE＝∠BAD，∠BDX＝∠BDA，所以第三个角 ∠BXD＝∠ABD＝60°。∠BXD 与 ∠YXZ 是对顶角，因此 ∠YXZ＝60°。对 △CEY、△AFZ 作同样推导，得到其余两个内角也是 60°，故 △XYZ 为等边三角形（1 分）。这就是卷面缺的理由。</p>
+        <p>第三步，A、Z、X、D 依次共线，所以 XZ＝AX－AZ＝12－4＝8（1 分），周长为 3×8＝24（1 分）。</p>
+      </div>
+      <div class="block">
+        <h3 id="question-23-part-3">（3）求 AX∶XD　4 分</h3>
+        <p>满分答案为 k(k＋1)∶1。它与上一问分别给条件，本问要对所有 k＞1 成立。考场直接写出正确比值即可。</p>
+        <p>理解方法：把 AX、XD 分别作为 △ABX、△DBX 的底，两三角形到 B 的高相同。要求线段比，只须求面积比。记 S(ABC) 为 △ABC 的面积。</p>
+        <p>① 由 AF∶FB＝1∶k 得 AE∶EC＝k∶1。△ABE、△CBE 同高，面积比为 k∶1。又因 X 在 BE 上，将这两个三角形的底 BE 同时换成 BX，两者面积都乘 BX/BE，故 S(ABX)/S(CBX)＝k。</p>
+        <p>② BC∶BD＝(k＋1)∶1。△CBX 与 △DBX 到直线 BC 的高相同，故 S(CBX)/S(DBX)＝k＋1。两式相乘并约去中间的 S(CBX)，得到 AX/XD＝k(k＋1)。</p>
+      </div>
+    </section>
+    <section aria-labelledby="question-24">
+      <h2 id="question-24">第 24 题　从正向全等到反向证明</h2>
+      <p class="intro">本题 6/12 分。前两问已拿满；末问要从“两条折线等长”反过来证明“两腰相等”。</p>
+      <div class="block">
+        <h3 id="question-24-part-1">（1）求周长　2 分</h3>
+        <p>直接答 21 得满分。核算时，由平角和三角形内角和得 ∠DBA＝∠CAE，再用 ∠BDA＝∠AEC、AB＝CA，得 △ABD≌△CAE（AAS），故 BD＝AE。于是 AD＋BD＝DE＝11，AB＝18－11＝7。△ABC 两腰相等且夹角为 60°，周长为 3×7＝21。</p>
+      </div>
+      <div class="block">
+        <h3 id="question-24-part-2">（2）证明中点关系　4 分</h3>
+        <p>∠ADB＝180°－45°＝135°＝∠AEC（1 分）。∠BAD＝45°－∠EAC＝∠ACE（1 分）。加上 AB＝AC，由 AAS 得 △BAD≌△ACE，故 BD＝AE、CE＝AD（1 分）。M 为 DE 中点，所以 BD＋CE＝AE＋AD＝2AD＋DE＝2(AD＋DM)＝2AM（1 分）。卷面已做到这四步。</p>
+      </div>
+      <div class="block">
+        <h3 id="question-24-part-3">（3）折线等长能推出什么　6 分</h3>
+        <figure><img src="../24-3.svg" alt="D、A、E 依次共线，B、C 在同侧。图中画出了经过 D、E 的两条折线。"><figcaption>第 24 题 · 图 3（原题）</figcaption></figure>
+        <p>结论为 AB＝AC。先把能从题设推出的角写出来：∠DAB＋α＋∠CAE＝180°，而 ∠DAB＋α＋∠DBA＝180°，所以 ∠DBA＝∠CAE（1 分）。</p>
+        <p>在射线 DB 上取 U，使 DU＝EA；在射线 DA 上取 V，使 DV＝EC。因为 ∠UDV＝∠AEC＝α，由 SAS 得 △DUV≌△EAC，故 UV＝AC，∠DUV＝∠EAC＝∠DBA（构造与全等共 2 分）。</p>
+        <p>若 U 在 D、B 之间，由上述对应角相等知 UV∥BA，故 V 也在 D、A 之间，于是 DU＋DV＜DB＋DA。若 U 在 B 外侧，同理 V 在 A 外侧，于是 DU＋DV＞DB＋DA。可是题设给出 DB＋DA＝EA＋EC＝DU＋DV，两种情形都被排除（2 分）。</p>
+        <p>所以 U 与 B 重合，V 与 A 重合。由 UV＝AC 得 AB＝AC（结论 1 分）。若已学相似，可由两组等角得 △DBA∽△EAC；设对应边比为 t，则 DB＋DA＝t(EA＋EC)，由正的边长和相等知 t＝1，从而 AB＝AC。</p>
+      </div>
+    </section>
+    <section aria-labelledby="practice">
+      <h2 id="practice">个人攻克计划　用变式检验是否学会</h2>
+      <p class="intro">先练卷面已确认的跳步，再测试两个空白小问。建议分三次，每次先独立写，之后才对答案。</p>
+      <div class="block">
+        <h3 id="practice-part-1">第一次　让阅卷人看见角是怎么得到的</h3>
+        <p>约 5 分钟。遮住答案，在图 2 圈出 △BDX，只写三行：哪两个角已有对应关系；由内角和得到哪个 60°；通过哪组对顶角把它送到 △XYZ。接着换到 Y 点，独立写出 ∠CEY＝∠BDA，∠ECY＝∠BAD，故 ∠CYE＝60°，其对顶角 ∠XYZ＝60°。</p>
+        <p>过关标准：换一个交点仍能写全三行，且角名中间的字母就是所说的顶点。若只能在 X 点复述，再旋转纸张重做 Y 点。</p>
+      </div>
+      <div class="block">
+        <h3 id="practice-part-2">第二次　从所求比值倒推该选哪两个三角形</h3>
+        <p>约 8 分钟。遮住解法，把第 23（3）问改为 AF∶FB＝1∶2。在纸上先画出以 AX、XD 为底、B 为共同顶点的两个三角形，再自己找中间三角形。核对两段面积比分别为 2∶1 和 3∶1，答案 AX∶XD＝6∶1。</p>
+        <p>再把参数改为 k＝4，并将问题反过来问 XD∶AX。正确结果为 1∶20。过关标准：无提示写出两个面积比，能指明每一次用哪条底和哪条高，还能在换问法后保持比的顺序。</p>
+      </div>
+      <div class="block">
+        <h3 id="practice-part-3">第三次　逆向证明先拿到第一步</h3>
+        <p>约 10 分钟。先用 3＋8＝5＋6 说明“和相等”为什么不足以推出“逐项相等”。然后不看答案做第 24（3）问：先写 ∠DBA＝∠CAE 的由来，再画 U、V，把 EA、EC 放到同一角的两条边上。用自己的话说明为什么一段较短时，另一段也必须较短。</p>
+        <p>过关标准：能排除“较短”和“较长”两种可能，并从两点重合推出目标边相等。完整证明没想通时，也应先在答卷上留下已经证明的等角。</p>
+      </div>
+      <div class="block">
+        <h3 id="practice-part-4">怎样查出空白的真正原因</h3>
+        <p>隔一天，不看讲评限时重做两道末问，记下开始时间和第一行有效关系。若空白，再分别给一句提示：“把 AX、XD 当作底”“先比较 ∠DBA 与 ∠CAE”。提示后能独立完成，下一轮练识别入口；有提示仍做不出，回练等高面积比或平行线截两边；不限时能做、限时反复留白，再调整时间分配。</p>
+        <p>考场可先圈出直接作答题，证明题若暂时卡住就先写已证关系、给末问留回看时间。下一套卷自查两项：有无直接从外角跳到目标角，有无把能独立证明的一步留在草稿上。</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

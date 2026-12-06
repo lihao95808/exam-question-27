@@ -9,7 +9,8 @@
     :root {color-scheme: light; --ink:#202925; --green:#235b50; --faint:#d2dcd5; --sans:"Microsoft YaHei","PingFang SC",sans-serif}
     * {box-sizing:border-box}
     body {margin:0; color:var(--ink); background:#edf0ed; font:17px/1.75 "Noto Serif SC","Songti SC","SimSun",serif}
-    nav {max-width:900px; margin:auto; padding:14px 0; display:flex; align-items:center; justify-content:space-between; font:14px var(--sans)}
+    nav {max-width:900px; margin:auto; padding:14px 0; display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; font:14px var(--sans)}
+    nav a:first-child {margin-right:auto}
     nav a {color:var(--green); text-underline-offset:4px}
     button {border:1px solid var(--green); background:var(--green); color:white; padding:9px 17px; border-radius:4px; font:inherit; cursor:pointer}
     main {max-width:900px; margin:0 auto 42px; padding:46px 58px 55px; background:white; border-top:5px solid var(--green); box-shadow:0 2px 14px #22352a12}
@@ -64,7 +65,7 @@
   </style>
 </head>
 <body>
-  <nav aria-label="试卷操作"><a href="../../">返回试卷首页</a><button type="button" onclick="window.print()">打印试卷</button></nav>
+  <nav aria-label="试卷操作"><a href="../../">返回试卷首页</a><a href="review/">考后讲评（含答案）</a><button type="button" onclick="window.print()">打印试卷</button></nav>
   <main>
     <header><p class="term">八年级上学期 · 数学</p><h1>期中几何综合题（二）</h1><p class="meta">平行练习卷　／　共 2 题　／　满分 22 分　／　建议用时 35 分钟</p></header>
     <div class="record">
