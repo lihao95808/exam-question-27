@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="299" height="185.23" viewBox="0 0 299 185.23" role="img" aria-labelledby="diagram-title">
+  <title id="diagram-title">图1　同侧构型与中点 M</title>
+  <g fill="none" stroke="#232b27" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="23,158.23 276,158.23"/>
+    <polyline points="23,158.23 116.29,25 113.36,158.23 224.17,84.21 276,158.23"/>
+  </g>
+  <g fill="#19231d">
+    <circle cx="113.36" cy="158.23" r="2.15"/>
+    <circle cx="116.29" cy="25" r="2.15"/>
+    <circle cx="224.17" cy="84.21" r="2.15"/>
+    <circle cx="23" cy="158.23" r="2.15"/>
+    <circle cx="276" cy="158.23" r="2.15"/>
+    <circle cx="149.5" cy="158.23" r="2.15"/>
+  </g>
+  <g font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="17" text-anchor="middle" fill="#15201a" stroke="white" stroke-width="2.5" paint-order="stroke">
+    <text x="113.36" y="176.23">A</text>
+    <text x="115.29" y="18">B</text>
+    <text x="229.17" y="77.21">C</text>
+    <text x="18" y="176.23">D</text>
+    <text x="281" y="176.23">E</text>
+    <text x="149.5" y="176.23">M</text>
+  </g>
+</svg>

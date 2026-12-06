@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="255" height="235" viewBox="0 -14 255 235" role="img" aria-labelledby="caption description">
+  <title id="caption">第 23 题图 1</title>
+  <desc id="description">等边三角形 ABC 的底边为 AB，点 D、E、F 分别在 BC、CA、AB 上。三处相同的刻痕表示 BD、CE、AF 等长。图中连接了 AD 和 BE。</desc>
+  <g fill="none" stroke="#232b27" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 196 L232 196 L127 14.135 Z M22 196 L197 135.378 M232 196 L92 74.756"/>
+    <path d="M57 192 V200 M211.04 167.69 L217.96 163.69 M106.04 42.45 L112.96 46.45"/>
+  </g>
+  <g fill="#16201b">
+    <circle cx="22" cy="196" r="2.2"/><circle cx="232" cy="196" r="2.2"/><circle cx="127" cy="14.135" r="2.2"/>
+    <circle cx="197" cy="135.378" r="2.2"/><circle cx="92" cy="74.756" r="2.2"/><circle cx="92" cy="196" r="2.2"/>
+  </g>
+  <g font-family="Georgia, Times New Roman, serif" font-size="17" font-style="italic" text-anchor="middle" fill="#15201a" stroke="white" stroke-width="2.6" paint-order="stroke">
+    <text x="12" y="207">A</text><text x="243" y="207">B</text><text x="127" y="7">C</text>
+    <text x="209" y="140">D</text><text x="80" y="76">E</text><text x="92" y="214">F</text>
+  </g>
+</svg>

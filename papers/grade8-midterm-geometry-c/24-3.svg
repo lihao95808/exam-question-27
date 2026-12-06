@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="299" height="173.39" viewBox="0 0 299 173.39" role="img" aria-labelledby="diagram-title">
+  <title id="diagram-title">图3　两条角平分线 BP、AQ 与中线 AM</title>
+  <g fill="none" stroke="#232b27" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="23,146.39 276,146.39"/>
+    <polyline points="23,146.39 79.61,25 142.06,146.39 225.68,38.49 276,146.39"/>
+    <polyline points="79.61,25 225.68,38.49"/>
+  </g>
+  <g fill="none" stroke="#414a45" stroke-width="1.35" stroke-linecap="round">
+    <polyline points="79.61,25 81.96,146.39"/>
+    <polyline points="142.06,146.39 251.08,92.95"/>
+    <polyline points="142.06,146.39 152.64,31.74"/>
+  </g>
+  <g fill="#19231d">
+    <circle cx="142.06" cy="146.39" r="2.15"/>
+    <circle cx="79.61" cy="25" r="2.15"/>
+    <circle cx="225.68" cy="38.49" r="2.15"/>
+    <circle cx="23" cy="146.39" r="2.15"/>
+    <circle cx="276" cy="146.39" r="2.15"/>
+    <circle cx="81.96" cy="146.39" r="2.15"/>
+    <circle cx="251.08" cy="92.95" r="2.15"/>
+    <circle cx="152.64" cy="31.74" r="2.15"/>
+  </g>
+  <g font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="17" text-anchor="middle" fill="#15201a" stroke="white" stroke-width="2.5" paint-order="stroke">
+    <text x="142.06" y="163.39">A</text>
+    <text x="74.61" y="18">B</text>
+    <text x="230.68" y="32.49">C</text>
+    <text x="18" y="163.39">D</text>
+    <text x="281" y="163.39">E</text>
+    <text x="81.96" y="163.39">P</text>
+    <text x="262.08" y="96.95">Q</text>
+    <text x="152.64" y="23.74">M</text>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="255" height="235" viewBox="0 -14 255 235" role="img" aria-labelledby="caption description">
+  <title id="caption">第 23 题图 2</title>
+  <desc id="description">线段 AD、BE、CF 的三个交点为 X、Y、Z，阴影表示它们围成的三角形。直线 AD 上的点依次为 A、Z、X、D。</desc>
+  <path d="M172 144.038 L112 92.077 L97 170.019 Z" fill="#e5eeea"/>
+  <g fill="none" stroke="#232b27" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 196 L232 196 L127 14.135 Z M22 196 L197 135.378 M232 196 L92 74.756 M127 14.135 L92 196"/>
+  </g>
+  <g fill="#16201b">
+    <circle cx="22" cy="196" r="2.2"/><circle cx="232" cy="196" r="2.2"/><circle cx="127" cy="14.135" r="2.2"/>
+    <circle cx="197" cy="135.378" r="2.2"/><circle cx="92" cy="74.756" r="2.2"/><circle cx="92" cy="196" r="2.2"/>
+    <circle cx="172" cy="144.038" r="2.2"/><circle cx="112" cy="92.077" r="2.2"/><circle cx="97" cy="170.019" r="2.2"/>
+  </g>
+  <g font-family="Georgia, Times New Roman, serif" font-size="17" font-style="italic" text-anchor="middle" fill="#15201a" stroke="white" stroke-width="2.6" paint-order="stroke">
+    <text x="12" y="207">A</text><text x="243" y="207">B</text><text x="127" y="7">C</text>
+    <text x="209" y="140">D</text><text x="80" y="76">E</text><text x="92" y="214">F</text>
+    <text x="169" y="160">X</text><text x="123" y="88">Y</text><text x="86" y="167">Z</text>
+  </g>
+</svg>

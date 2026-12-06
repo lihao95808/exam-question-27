@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="202.31" height="190" viewBox="0 0 202.31 190" role="img" aria-labelledby="diagram-title">
+  <title id="diagram-title">图2　异侧构型和截取的点 P</title>
+  <g fill="none" stroke="#232b27" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="23,111.89 136.43,111.89"/>
+    <polyline points="89.72,111.89 162.63,25 23,111.89 179.31,163 136.43,111.89"/>
+  </g>
+  <g fill="none" stroke="#414a45" stroke-width="1.35" stroke-linecap="round">
+    <polyline points="119.74,76.11 136.43,111.89"/>
+  </g>
+  <g fill="#19231d">
+    <circle cx="23" cy="111.89" r="2.15"/>
+    <circle cx="89.72" cy="111.89" r="2.15"/>
+    <circle cx="136.43" cy="111.89" r="2.15"/>
+    <circle cx="162.63" cy="25" r="2.15"/>
+    <circle cx="179.31" cy="163" r="2.15"/>
+    <circle cx="119.74" cy="76.11" r="2.15"/>
+  </g>
+  <g font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="17" text-anchor="middle" fill="#15201a" stroke="white" stroke-width="2.5" paint-order="stroke">
+    <text x="16" y="124.89">A</text>
+    <text x="89.72" y="131.89">D</text>
+    <text x="139.43" y="131.89">E</text>
+    <text x="167.63" y="20">B</text>
+    <text x="184.31" y="179">C</text>
+    <text x="109.74" y="75.11">P</text>
+  </g>
+</svg>
