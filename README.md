@@ -4,6 +4,7 @@
 
 ## 在线访问
 
+- [八年级上学期期中几何综合题（二）（平行卷，22 分）](https://lihao95808.github.io/exam-question-27/papers/grade8-midterm-geometry-b/)
 - [八年级上学期期中几何综合题（第 23、24 题，22 分）](https://lihao95808.github.io/exam-question-27/papers/grade8-midterm-geometry/)
 - 七年级下学期期末试卷（二）：https://lihao95808.github.io/exam-question-27/
 - 往期试卷（一）：https://lihao95808.github.io/exam-question-27/papers/set-a/

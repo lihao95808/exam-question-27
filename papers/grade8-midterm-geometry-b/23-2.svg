@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="236.30" height="228.00" viewBox="0 0 236.30 228.00">
+<g fill="none" stroke="#232b27" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65">
+<polyline points="118.15,30.00 20.00,200.00 216.30,200.00 118.15,30.00"/>
+<polyline points="118.15,30.00 69.07,200.00"/>
+<polyline points="20.00,200.00 191.76,157.50"/>
+<polyline points="216.30,200.00 93.61,72.50"/>
+</g>
+<g fill="#16201b">
+<circle cx="118.15" cy="30.00" r="2.15"/>
+<circle cx="20.00" cy="200.00" r="2.15"/>
+<circle cx="216.30" cy="200.00" r="2.15"/>
+<circle cx="69.07" cy="200.00" r="2.15"/>
+<circle cx="191.76" cy="157.50" r="2.15"/>
+<circle cx="93.61" cy="72.50" r="2.15"/>
+<circle cx="72.85" cy="186.92" r="2.15"/>
+<circle cx="103.05" cy="82.31" r="2.15"/>
+<circle cx="178.55" cy="160.77" r="2.15"/>
+</g>
+<g font-family="Georgia, Times New Roman, serif" font-size="17" font-style="italic" text-anchor="middle" fill="#15201a" stroke="white" stroke-width="2.8" paint-order="stroke">
+<text x="118.15" y="23.00">A</text>
+<text x="11.00" y="210.00">B</text>
+<text x="225.30" y="210.00">C</text>
+<text x="69.07" y="217.00">D</text>
+<text x="201.76" y="156.50">E</text>
+<text x="81.61" y="76.50">F</text>
+<text x="61.85" y="182.92">X</text>
+<text x="116.05" y="87.31">Z</text>
+<text x="181.55" y="151.77">Y</text>
+</g>
+</svg>
