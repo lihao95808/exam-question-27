@@ -59,11 +59,48 @@
       th, td { padding: 6px; }
       figure { float: none; width: min(100%, 210px); margin: 9px auto 12px; }
     }
+    h2, h3 { scroll-margin-top: 1em; }
+    .formula { padding: 9px 14px; background: var(--tint); border-left: 3px solid var(--green); }
+    .note { font: 15px/1.75 var(--sans); color: var(--muted); }
+    .diagrams { display:grid; gap:12px; margin:16px 0; }
+    .three { grid-template-columns:repeat(3, minmax(0,1fr)); }
+    .two { grid-template-columns:repeat(2, minmax(0,1fr)); }
+    .diagrams figure { width:auto; float:none; margin:0; }
+    .diagrams figcaption { font-size:14px; }
+    .two img { max-height:150px; }
+    .experiment { margin-top:14px; background:var(--tint); padding:14px 18px; font:15px/1.7 var(--sans); }
+    input[type=range] { width:100%; margin:10px 0; accent-color:var(--green); }
+    summary { color: var(--green); cursor:pointer; font:600 16px/1.6 var(--sans); padding:8px 0; }
+    details { border-bottom:1px solid var(--line); }
+    details[open] { padding-bottom:8px; }
+    .tools[aria-label="下一轮练习"] a { padding:10px 16px; color:white; background:var(--green); text-decoration:none; border-radius:4px; }
+    @media screen and (max-width:640px) {
+      .diagrams { grid-template-columns:1fr; }
+      .diagrams figure { padding:10px; }
+      .diagrams img { max-height:185px; }
+      .scores { font-size:13px; }
+      .scores :is(th,td) { padding:6px 4px; }
+    }
     @page { size: A4; margin: 15mm 16mm; }
     @media print {
       html { background: white; }
-      body { color: black; font-size: 13pt; line-height: 1.62; }
-      .tools, .contents { display: none; }
+      body { color: black; font-size: 11.5pt; line-height: 1.5; }
+      .tools, .contents, .experiment, header .intro, section .intro a { display: none; }
+      .diagrams { margin:2mm 0; gap:3mm; break-inside:avoid; }
+      .diagrams img { max-height:33mm; }
+      .two img { max-height:30mm; }
+      .diagrams figcaption, .note { font-size:10pt; }
+      .formula {padding:1.5mm 3mm;}
+      a {text-decoration:none;color:inherit}
+      summary {font-size:10.5pt; padding:1mm 0}
+      details {break-inside:avoid}
+      details[open] {padding-bottom:0}
+      section[aria-labelledby="practice"] {font-size:11pt;line-height:1.42}
+      section[aria-labelledby="practice"] .block {margin-top:2mm}
+      section[aria-labelledby="practice"] .block p {margin:.7mm 0}
+      details::details-content {content-visibility:visible}
+      .block, .diagrams {print-color-adjust:exact}
+      h3 {line-height:1.35}
       main { width: auto; max-width: none; border: 0; margin: 0; padding: 0; box-shadow: none; }
       header { padding-bottom: 2.5mm; }
       .term { font-size: 10pt; }
@@ -94,14 +131,17 @@
   <main>
     <header>
       <p class="term">八年级上学期数学 · 期中几何综合题（二）</p>
-      <h1>考后讲评</h1>
+      <h1>考后讲评与分步解法</h1>
+      <p class="intro">点击表格里的题号看每一步。想先订正失分题，可以从 <a href="#question-23-part-2">23（2）证明跳步</a>、<a href="#question-23-part-3">23（3）线段比</a>、<a href="#question-24-part-3">24（3）逆向证明</a> 开始。</p>
     </header>
     <nav class="contents" aria-label="讲评目录">
       <ol>
         <li><a href="#scores">分项得分</a></li>
-        <li><a href="#question-23">第 23 题详解</a></li>
-        <li><a href="#question-24">第 24 题详解</a></li>
-        <li><a href="#practice">订正计划</a></li>
+        <li><a href="#question-23">23 交点角</a></li>
+        <li><a href="#question-23-part-3">23 面积比</a></li>
+        <li><a href="#question-24">24 全等与中点</a></li>
+        <li><a href="#question-24-part-3">24 折线等长</a></li>
+        <li><a href="#practice">订正自测</a></li>
       </ol>
     </nav>
     <section aria-labelledby="scores">
@@ -112,89 +152,176 @@
         <table class="scores" aria-labelledby="scores-part-1">
           <thead><tr><th scope="col">小问</th><th scope="col">得分</th><th scope="col">卷面证据与扣分依据</th></tr></thead>
           <tbody>
-            <tr><th scope="row">23（1）</th><td>2/2</td><td>用 SAS 证明 △ECB≌△DBA，写出 ∠BAD＝∠CBE。边、夹角和顶点顺序正确。</td></tr>
-            <tr><th scope="row">23（2）</th><td>3/4</td><td>补证第三组三角形对应关系（1）；断言内三角形三角相等，缺转换依据（0）；XZ＝8（1），周长＝24（1）。</td></tr>
-            <tr><th scope="row">23（3）</th><td>0/4</td><td>只见“解”，没有比值。本问直接写对结果即可得 4 分。</td></tr>
-            <tr><th scope="row">24（1）</th><td>2/2</td><td>求得 AB＝7，并写出 △ABC 的周长为 21。原题允许直接写结果。</td></tr>
-            <tr><th scope="row">24（2）</th><td>4/4</td><td>两组角对应正确（各 1），△BAD≌△ACE 及对应边正确（1），利用中点推出 BD＋CE＝2AM（1）。</td></tr>
-            <tr><th scope="row">24（3）</th><td>0/6</td><td>两张答卷中均未见此问的判断或证明。</td></tr>
+            <tr><th scope="row"><a href="#question-23-part-1">23（1）</a></th><td>2/2</td><td>用 SAS 证明 △ECB≌△DBA，写出 ∠BAD＝∠CBE。边、夹角和顶点顺序正确。</td></tr>
+            <tr><th scope="row"><a href="#question-23-part-2">23（2）</a></th><td>3/4</td><td>全等对应、XZ＝8、周长＝24 各得 1 分。还缺一步：为什么交点处的内角相等？</td></tr>
+            <tr><th scope="row"><a href="#question-23-part-3">23（3）</a></th><td>0/4</td><td>只见“解”，没有比值。本问直接写对结果即可得 4 分。</td></tr>
+            <tr><th scope="row"><a href="#question-24-part-1">24（1）</a></th><td>2/2</td><td>求得 AB＝7，并写出 △ABC 的周长为 21。原题允许直接写结果。</td></tr>
+            <tr><th scope="row"><a href="#question-24-part-2">24（2）</a></th><td>4/4</td><td>两组角对应正确（各 1），△BAD≌△ACE 及对应边正确（1），利用中点推出 BD＋CE＝2AM（1）。</td></tr>
+            <tr><th scope="row"><a href="#question-24-part-3">24（3）</a></th><td>0/6</td><td>两张答卷中均未见此问的判断或证明。</td></tr>
           </tbody>
         </table>
       </div>
       <div class="block">
-        <h3 id="scores-part-2">卷面能确认的个人技能</h3>
-        <p>四个有实质作答的小问拿到 11/12。第 24（2）问独立写对了角、全等顺序、对应边和中点换算，说明常见全等证明及其后的运算已经能落实在卷面上。</p>
-        <p>最明确的短板是检查证明中间有没有跳步。连续两套卷的第 23（2）问都已找到全等，却都少写了从外层三角形的角到内层目标角的理由。这是比“几何不扎实”更具体、也更容易纠正的问题。</p>
-        <p>两道末问合计占 10 分，没有留下足以判断思路的作答。需要实测的两项技能是：看到线段比能否自己选面积法；看到逆命题能否先写一条由题设推出的等角。仅凭空白，无法判定是知识、方法选择还是时间分配出了问题。</p>
+        <h3 id="scores-part-2">你最值得先补哪一步？</h3>
+        <p>四个有实质作答的小问拿到 11/12。第 24（2）问写对了角、全等顺序、对应边和中点换算，说明常见全等证明及其后的运算已经能落实在卷面上。</p>
+        <p>最明确的短板是检查证明中间有没有跳步。连续两套卷的第 23（2）问都已找到全等，却都少写了从外层三角形的角到内层目标角的理由。下次写出“所以”时，指一指前后两个角的顶点。如果顶点变了，写明用的是全等、内角和还是对顶角。</p>
+        <p>两道末问占 10 分，卷面上看不出你卡在哪一步。先试两个动作：把 AX 和 XD 当成底边，画出两个同高三角形；再把第 24（3）问中能确定的等角写下来。做完文末的三道自测，再判断接下来练什么。</p>
       </div>
     </section>
     <section aria-labelledby="question-23">
-      <h2 id="question-23">第 23 题　从全等走到交点与比例</h2>
-      <p class="intro">本题 5/10 分。优先拿回第（2）问漏掉的 1 分，再解决第（3）问的 4 分。</p>
+      <h2 id="question-23">第 23 题　把对应角用到交点上</h2>
+      <p class="intro">等边 △ABC 中，D、E、F 分别在 BC、CA、AB 上，BD＝CE＝AF，且 0＜AF＜FB。<a href="../#q23">对照原题</a></p>
       <div class="block">
-        <h3 id="question-23-part-1">（1）证明对应角　2 分</h3>
-        <p>AB＝BC，BD＝CE，∠ABD＝∠BCE＝60°。由 SAS 得 △ABD≌△BCE，故 ∠BAD＝∠CBE。列对条件 1 分，证明全等并写出对应角 1 分。学生调换三角形书写顺序，顶点仍一一匹配，给满分。</p>
+        <h3 id="question-23-part-1">（1）证明 ∠BAD＝∠CBE　2 / 2 分</h3>
+        <figure><img src="../23-1.svg" alt="角 BAD 在三角形 ABD 中，角 CBE 在三角形 BCE 中。"><figcaption>把要证的两个角分别放回三角形</figcaption></figure>
+        <p><b>从目标倒着找。</b>∠BAD 的两条边经过 B、D，先圈出 △ABD。∠CBE 的两条边经过 C、E，再圈出 △BCE。要让 A 处的角对应 B 处的角，可以试证这两个三角形全等。</p>
+        <p>等边三角形三边相等，三个内角都是 60°。D 在 BC 上，E 在 CA 上，因此 AB＝BC，∠ABD＝∠BCE＝60°。再用题给的 BD＝CE，凑齐了两组边和它们的夹角。</p>
+        <p class="formula">△ABD≌△BCE（边角边，SAS），所以 ∠BAD＝∠CBE。</p>
+        <p>你写的 △ECB≌△DBA 把两边的顶点同时倒过来，对应关系成立。条件写对得 1 分，全等和对应角再得 1 分。</p>
       </div>
       <div class="block">
-        <h3 id="question-23-part-2">（2）判断形状并求周长　4 分</h3>
-        <figure><img src="../23-2.svg" alt="AD、BE、CF 两两相交，X 在 AD 与 BE 的交点，Y 在 BE 与 CF 的交点，Z 在 CF 与 AD 的交点。"><figcaption>第 23 题 · 图 2</figcaption></figure>
-        <p>第一步，沿用上问并同理得到 △ABD≌△BCE≌△CAF（1 分）。此时已经得到大三角形里的对应角，还要把它们用到交点 X、Y、Z。</p>
-        <p>第二步，单独看 △BDX。∠DBX＝∠CBE＝∠BAD，∠BDX＝∠BDA，所以第三个角 ∠BXD＝∠ABD＝60°。∠BXD 与 ∠YXZ 是对顶角，因此 ∠YXZ＝60°。对 △CEY、△AFZ 作同样推导，得到其余两个内角也是 60°，故 △XYZ 为等边三角形（1 分）。这就是卷面缺的理由。</p>
-        <p>第三步，A、Z、X、D 依次共线，所以 XZ＝AX－AZ＝12－4＝8（1 分），周长为 3×8＝24（1 分）。</p>
+        <h3 id="question-23-part-2">（2）为什么里面的三角形是等边的？　3 / 4 分</h3>
+        <figure><img src="angles-x.svg" alt="X 处橙色的角 BXD 和角 YXZ 是对顶角。浅黄为三角形 BDX，浅绿为三角形 XYZ。"><figcaption>只看 X 处的两块橙色角，它们正好相对</figcaption></figure>
+        <p><b>你已经写到</b> ∠BAD＝∠CBE＝∠ACF。它们的顶点是 A、B、C，目标角的顶点却是 X、Y、Z。扣掉的 1 分就在这两个结论之间。</p>
+        <p><b>先算 X。</b>由第（1）问，同理得 △ABD≌△BCE≌△CAF。设 ∠BAD＝u，∠BDA＝v。因为 △ABD 在 B 点的角是 60°，所以 u＋v＝180°－60°＝120°。</p>
+        <p>在 △BDX 中，射线 BD、BC 重合，BX、BE 重合，所以 ∠DBX＝∠CBE＝u。又因 X 在 AD 上，∠BDX＝∠BDA＝v。用三角形内角和求出第三个角。</p>
+        <p class="formula">∠BXD＝180°－u－v＝60°。由对顶角相等，∠YXZ＝60°。</p>
+        <p><b>再算 Y。</b>在 △CEY 中，∠ECY＝∠ACF＝u，∠CEY＝∠CEB＝v。于是 ∠CYE＝60°，它的对顶角 ∠XYZ 也等于 60°。第三个内角为 180°－60°－60°＝60°。三个角相等，所对的三条边也相等。</p>
+        <p><b>算周长。</b>A、Z、X、D 依次排列，AX＝AZ＋ZX。故 XZ＝12－4＝8，等边三角形周长＝3×边长＝<strong>24</strong>。</p>
+        <p class="note">四个得分点依次为全等对应、证明等边、求出边长、求出周长，各 1 分。本次第 1、3、4 点已得分。</p>
+      </div>
+    </section>
+    <section aria-labelledby="question-23-part-3">
+      <h2 id="question-23-part-3">第 23（3）问　怎样从线段比想到面积？</h2>
+      <p class="intro">0 / 4 分。照片里只见“解”。这一问用 AF∶FB＝1∶k（k＞1）替换上一问的长度条件，求 AX∶XD。直接写对比值可得 4 分。</p>
+      <div class="block">
+        <h3>先画出你要比较的两个三角形</h3>
+        <p>AX 和 XD 在同一条直线 AD 上。选一个共同顶点 B，就有了 △ABX 和 △DBX。它们的高都是 B 到直线 AD 的距离。记 S(ABX) 为 △ABX 的面积。</p>
+        <p class="formula">三角形面积＝底×高÷2。高相同时，面积比＝底边比。<br>所以 AX∶XD＝S(ABX)∶S(DBX)。</p>
+      </div>
+      <div class="diagrams three">
+        <figure><img src="area-target.svg" alt="以 B 为公共顶点，AX 与 XD 是两条底。"><figcaption>① 目标两块共用从 B 到 AD 的高</figcaption></figure>
+        <figure><img src="area-swap.svg" alt="先沿 AC 比较 AE 与 EC，再把底边 BE 同时缩成 BX。"><figcaption>② 先比较 AE 与 EC，再把 BE 换成 BX</figcaption></figure>
+        <figure><img src="area-base.svg" alt="大三角形 BCX 含小三角形 BDX，二者的顶点都是 X。"><figcaption>③ 从 X 看，整块以 BC 为底，橙色块以 BD 为底</figcaption></figure>
       </div>
       <div class="block">
-        <h3 id="question-23-part-3">（3）求 AX∶XD　4 分</h3>
-        <p>满分答案为 k(k＋1)∶1。它与上一问分别给条件，本问要对所有 k＞1 成立。考场直接写出正确比值即可。</p>
-        <p>理解方法：把 AX、XD 分别作为 △ABX、△DBX 的底，两三角形到 B 的高相同。要求线段比，只须求面积比。记 S(ABC) 为 △ABC 的面积。</p>
-        <p>① 由 AF∶FB＝1∶k 得 AE∶EC＝k∶1。△ABE、△CBE 同高，面积比为 k∶1。又因 X 在 BE 上，将这两个三角形的底 BE 同时换成 BX，两者面积都乘 BX/BE，故 S(ABX)/S(CBX)＝k。</p>
-        <p>② BC∶BD＝(k＋1)∶1。△CBX 与 △DBX 到直线 BC 的高相同，故 S(CBX)/S(DBX)＝k＋1。两式相乘并约去中间的 S(CBX)，得到 AX/XD＝k(k＋1)。</p>
+        <h3>用一块中间面积，把两个已知比接起来</h3>
+        <p><b>先数边长。</b>把 AF 看成 1 份，则 FB 是 k 份，三条大边各为 k＋1 份。又有 CE＝BD＝AF，所以 AE 是 k 份，EC 和 BD 各是 1 份。</p>
+        <p><b>看图②。</b>△ABE、△CBE 的底 AE、EC 在同一条直线上，顶点都是 B，故面积比为 k∶1。现在把它们换个方向看，改用公共底 BE。把 BE 缩成 BX 时，顶点 A、C 到直线 BE 的距离各自不变，两块面积都乘了同一个数 BX/BE，比值仍为 k∶1。</p>
+        <p class="formula">S(ABX)∶S(CBX)＝k∶1。</p>
+        <p><b>看图③。</b>△CBX 和 △DBX 以 BC 和 BD 为底，同高，所以 S(CBX)∶S(DBX)＝(k＋1)∶1。把最小的 S(DBX) 记作 1 份，S(CBX) 就有 k＋1 份，S(ABX) 又是它的 k 倍。</p>
+        <p class="formula"><strong>AX∶XD＝k(k＋1)∶1。</strong> 回到图①，这是两块同高三角形的底边比。</p>
+        <p>三幅分解图取 k＝2。此时小块 1 份，中间用到的 △CBX 有 3 份，目标 △ABX 有 6 份，所以 AX∶XD＝6∶1。</p>
+        <div class="experiment"><label for="ratio-k">换个数，先心算再核对　k＝<output id="k-label" for="ratio-k">2</output></label>
+          <input type="range" id="ratio-k" min="2" max="8" value="2" step="1">
+          <p id="ratio-result" aria-live="polite">S(DBX) 为 1 份，S(CBX) 为 3 份，S(ABX) 为 6 份。AX∶XD＝6∶1。</p>
+        </div>
       </div>
     </section>
     <section aria-labelledby="question-24">
-      <h2 id="question-24">第 24 题　从正向全等到反向证明</h2>
-      <p class="intro">本题 6/12 分。前两问已拿满；末问要从“两条折线等长”反过来证明“两腰相等”。</p>
+      <h2 id="question-24">第 24 题　先认清对应边，再换算长度</h2>
+      <p class="intro">本题 6 / 12 分。三问的条件各自独立。前两问你都做对了，第三问可以借用找角的方法。<a href="../#q24">对照原题</a></p>
       <div class="block">
-        <h3 id="question-24-part-1">（1）求周长　2 分</h3>
-        <p>直接答 21 得满分。核算时，由平角和三角形内角和得 ∠DBA＝∠CAE，再用 ∠BDA＝∠AEC、AB＝CA，得 △ABD≌△CAE（AAS），故 BD＝AE。于是 AD＋BD＝DE＝11，AB＝18－11＝7。△ABC 两腰相等且夹角为 60°，周长为 3×7＝21。</p>
+        <h3 id="question-24-part-1">（1）从已知周长求另一个周长　2 / 2 分</h3>
+        <figure><img src="../24-1.svg" alt="D、A、E 共线，B、C 在同侧。比较左边的三角形 ABD 和右边的三角形 CAE。"><figcaption>先找能替换 BD 的那条边</figcaption></figure>
+        <p>已知 DE＝11，△ADB 的周长为 18。AB＝AC，夹角为 60°，两个底角各为 (180°－60°)÷2＝60°。所以 △ABC 等边，只需求出 AB。</p>
+        <p><b>从周长倒推。</b>AB＝18－(AD＋BD)，而已知 DE＝AD＋AE。两个式子里都有 AD。如果能证明 BD＝AE，就能直接相减。</p>
+        <p>在 A 点，∠DAB＋60°＋∠CAE＝180°。在 △DBA 中，∠DAB＋60°＋∠DBA＝180°。减去相同部分，得到 ∠DBA＝∠CAE。</p>
+        <p>再用 ∠BDA＝∠AEC＝60°、AB＝CA，两角及其中一角的对边分别相等，得 △ABD≌△CAE（角角边，AAS），因此 BD＝AE。</p>
+        <p class="formula">AB＝18－(AD＋AE)＝18－11＝7。所求周长＝3×7＝<strong>21</strong>。</p>
+        <p>这问直接写 21 就得 2 分。考场上可把推导留在草稿纸上。</p>
       </div>
       <div class="block">
-        <h3 id="question-24-part-2">（2）证明中点关系　4 分</h3>
-        <p>∠ADB＝180°－45°＝135°＝∠AEC（1 分）。∠BAD＝45°－∠EAC＝∠ACE（1 分）。加上 AB＝AC，由 AAS 得 △BAD≌△ACE，故 BD＝AE、CE＝AD（1 分）。M 为 DE 中点，所以 BD＋CE＝AE＋AD＝2AD＋DE＝2(AD＋DM)＝2AM（1 分）。卷面已做到这四步。</p>
+        <h3 id="question-24-part-2">（2）为什么中点会带来两倍关系？　4 / 4 分</h3>
+        <figure><img src="../24-2.svg" alt="A、D、M、E 依次共线，B、C 分居两侧，DM 与 ME 等长。"><figcaption>本问 D 在 A、E 之间，先看清点序</figcaption></figure>
+        <p>目标是 BD＋CE＝2AM。右边在直线 AE 上，左边有两条斜线段。先把斜线段换成同一直线上的线段。下面四步各 1 分。</p>
+        <p><b>① 找邻补角。</b>DA 和 DE 方向相反，所以 ∠ADB＝180°－∠BDE＝135°＝∠AEC。</p>
+        <p><b>② 找相等的余下部分。</b>∠BAD＝45°－∠EAC。又由 △ACE 的内角和，∠ACE＝180°－135°－∠EAC。两式右边相同，所以 ∠BAD＝∠ACE。</p>
+        <p><b>③ 用全等换边。</b>结合 AB＝AC，有 △BAD≌△ACE（AAS）。按 B ↔ A、A ↔ C、D ↔ E 配对，得到 BD＝AE、CE＝AD。</p>
+        <p><b>④ 用中点收尾。</b>M 是 DE 的中点，故 DM＝ME，DE＝2DM。又因 AM＝AD＋DM，可得</p>
+        <p class="formula">BD＋CE＝AE＋AD＝2AD＋DE＝2(AD＋DM)＝<strong>2AM</strong>。</p>
+      </div>
+    </section>
+    <section aria-labelledby="question-24-part-3">
+      <h2 id="question-24-part-3">第 24（3）问　怎样用上两条折线等长？</h2>
+      <p class="intro">0 / 6 分。两张照片中未见这问的作答。已知 D、A、E 依次共线，B、C 在直线 DE 同侧，射线 AB 在 ∠DAC 内，∠BDA＝∠BAC＝∠AEC＝α，0°＜α＜90°，BD＋DA＝CE＋EA。判断 AB 与 AC 的关系并证明。</p>
+      <div class="block">
+        <figure><img src="../24-3.svg" alt="两条折线分别从 B 经 D 到 A、从 C 经 E 到 A。"><figcaption>原图中，先找 D、E 处相等的夹角</figcaption></figure>
+        <h3>先写能确定的等角　1 分</h3>
+        <p>3＋8＝5＋6，但 3 和 5 并不相等。所以不能只凭总和就断定 BD＝EA。回看第（1）问，把 60° 换成 α，仍能列出两个和为 180° 的式子。</p>
+        <p>平角给出 ∠DAB＋α＋∠CAE＝180°。△DBA 的内角和给出 ∠DAB＋α＋∠DBA＝180°。消去相同的两项，得 <strong>∠DBA＝∠EAC</strong>。</p>
       </div>
       <div class="block">
-        <h3 id="question-24-part-3">（3）折线等长能推出什么　6 分</h3>
-        <figure><img src="../24-3.svg" alt="D、A、E 依次共线，B、C 在同侧。图中画出了经过 D、E 的两条折线。"><figcaption>第 24 题 · 图 3（原题）</figcaption></figure>
-        <p>结论为 AB＝AC。先把能从题设推出的角写出来：∠DAB＋α＋∠CAE＝180°，而 ∠DAB＋α＋∠DBA＝180°，所以 ∠DBA＝∠CAE（1 分）。</p>
-        <p>在射线 DB 上取 U，使 DU＝EA；在射线 DA 上取 V，使 DV＝EC。因为 ∠UDV＝∠AEC＝α，由 SAS 得 △DUV≌△EAC，故 UV＝AC，∠DUV＝∠EAC＝∠DBA（构造与全等共 2 分）。</p>
-        <p>若 U 在 D、B 之间，由上述对应角相等知 UV∥BA，故 V 也在 D、A 之间，于是 DU＋DV＜DB＋DA。若 U 在 B 外侧，同理 V 在 A 外侧，于是 DU＋DV＞DB＋DA。可是题设给出 DB＋DA＝EA＋EC＝DU＋DV，两种情形都被排除（2 分）。</p>
-        <p>所以 U 与 B 重合，V 与 A 重合。由 UV＝AC 得 AB＝AC（结论 1 分）。若已学相似，可由两组等角得 △DBA∽△EAC；设对应边比为 t，则 DB＋DA＝t(EA＋EC)，由正的边长和相等知 t＝1，从而 AB＝AC。</p>
+        <h3>把右边的三角形搬到左边　2 分</h3>
+        <p>两组角相等，三角形的大小还有可能不同。要比较两条折线的长度，把它们放到同一个角的两条射线上，就可以逐段比较远近。</p>
+        <p>在射线 DB 上取 U，使 DU＝EA。在射线 DA 上取 V，使 DV＝EC。连接 UV。由 ∠UDV＝∠AEC＝α，结合两组边相等，得 △DUV≌△EAC（SAS）。所以 <strong>UV＝AC</strong>，∠DUV＝∠EAC＝∠DBA。</p>
+        <p>目标变成证明 U 与 B、V 与 A 分别重合。原来的折线等长条件也跟着变成了 <strong>DU＋DV＝DB＋DA</strong>。</p>
+      </div>
+      <div class="block">
+        <h3>排除两种不重合的情况　2 分</h3>
+        <p>若 U 与 B 不重合，∠DUV 和 ∠DBA 是一对相等的同位角，因此 UV∥BA。下面两图分别试画 U 靠内和靠外时的位置。</p>
+        <div class="diagrams two">
+          <figure><img src="cut-inner.svg" alt="假设 U 在线段 DB 内，平行线 UV 截得 V 在 DA 内。"><figcaption>假设一　DU＜DB，橙线截在里面</figcaption></figure>
+          <figure><img src="cut-outer.svg" alt="假设 U 越过 B，平行线 UV 截得 V 也越过 A。"><figcaption>假设二　DU＞DB，橙线截在外面</figcaption></figure>
+        </div>
+        <p>若 U 在 D、B 之间，过 U 作 BA 的平行线，它进入 △DBA 后无法与 BA 相交，只能从 DA 边穿出，所以 V 在 D、A 之间。两段都较短，DU＋DV＜DB＋DA。</p>
+        <p>若 U 越过 B，就在较大的 △DUV 中看过 B 的平行线 BA。同理 A 在 D、V 之间。两段都较长，DU＋DV＞DB＋DA。这也与题设矛盾。</p>
+      </div>
+      <div class="block">
+        <h3>回到原题要比较的两条边　1 分</h3>
+        <p>只剩 DU＝DB。两点在同一射线上，故 U 与 B 重合。由和相等得 DV＝DA，故 V 与 A 重合。于是 <strong>AB＝UV＝AC</strong>，所以 △ABC 是等腰三角形。</p>
+        <p class="note">已学相似时还可以这样检验：由两组等角得 △DBA∽△EAC。设对应边之比为 t，则 DB＝t·EA，DA＝t·EC。两式相加得 DB＋DA＝t(EA＋EC)。两边的和相等且为正，故 t＝1，于是 AB＝AC。</p>
       </div>
     </section>
     <section aria-labelledby="practice">
-      <h2 id="practice">个人攻克计划　用变式检验是否学会</h2>
-      <p class="intro">先练卷面已确认的跳步，再测试两个空白小问。建议分三次，每次先独立写，之后才对答案。</p>
+      <h2 id="practice">订正练习　合上讲评，再做一遍</h2>
+      <p class="intro">每题先在纸上写，卡住时展开提示，做完再核对答案。能换一个条件独立讲清理由，就可以进入下一轮。</p>
       <div class="block">
-        <h3 id="practice-part-1">第一次　让阅卷人看见角是怎么得到的</h3>
-        <p>约 5 分钟。遮住答案，在图 2 圈出 △BDX，只写三行：哪两个角已有对应关系；由内角和得到哪个 60°；通过哪组对顶角把它送到 △XYZ。接着换到 Y 点，独立写出 ∠CEY＝∠BDA，∠ECY＝∠BAD，故 ∠CYE＝60°，其对顶角 ∠XYZ＝60°。</p>
-        <p>过关标准：换一个交点仍能写全三行，且角名中间的字母就是所说的顶点。若只能在 X 点复述，再旋转纸张重做 Y 点。</p>
+        <h3 id="practice-part-1">练习一　把 X 换成 Z，能补上那 1 分吗？</h3>
+        <p>沿用第 23 题图 2。只看 △AFZ，证明 ∠XZY＝60°。限制自己写三行，每行注明用到的性质。</p>
+        <details><summary>提示：从 A、F 两个角开始</summary><p>在 △ABD 中记 ∠BAD＝u、∠BDA＝v。找出 △AFZ 中哪两个角分别等于 u、v。</p></details>
+        <details><summary>核对三行证明</summary><p>① ∠FAZ＝∠BAD＝u，∠AFZ＝∠AFC＝∠BDA＝v（共线、全等对应角）。<br>② ∠AZF＝180°－(u＋v)＝60°（三角形内角和）。<br>③ ∠XZY＝∠AZF＝60°（对顶角相等）。</p></details>
+        <p class="note">过关标准：换到任一交点，都能说出外侧三角形的两个角和对应的对顶角。</p>
       </div>
       <div class="block">
-        <h3 id="practice-part-2">第二次　从所求比值倒推该选哪两个三角形</h3>
-        <p>约 8 分钟。遮住解法，把第 23（3）问改为 AF∶FB＝1∶2。在纸上先画出以 AX、XD 为底、B 为共同顶点的两个三角形，再自己找中间三角形。核对两段面积比分别为 2∶1 和 3∶1，答案 AX∶XD＝6∶1。</p>
-        <p>再把参数改为 k＝4，并将问题反过来问 XD∶AX。正确结果为 1∶20。过关标准：无提示写出两个面积比，能指明每一次用哪条底和哪条高，还能在换问法后保持比的顺序。</p>
+        <h3 id="practice-part-2">练习二　把比的顺序调过来</h3>
+        <p>沿用第 23（3）问，改为 AF∶FB＝1∶4。求 XD∶AX。写出用到的两个面积比，并说出每组底边在哪条直线上。</p>
+        <details><summary>提示：从面积最小的那一块开始</summary><p>令 S(DBX)＝1，把底 BD 换成 BC，再用 AE 与 EC 的比。最后检查题目要求哪一段写在前面。</p></details>
+        <details><summary>核对面积和比的顺序</summary><p>S(CBX)∶S(DBX)＝BC∶BD＝5∶1。由 AE∶EC＝4∶1，将公共底 BE 换成 BX，得 S(ABX)∶S(CBX)＝4∶1。于是 S(ABX)＝20，XD∶AX＝1∶20。</p></details>
+        <p class="note">过关标准：能从底和高解释两个倍数，结果的前后顺序与题目一致。</p>
       </div>
       <div class="block">
-        <h3 id="practice-part-3">第三次　逆向证明先拿到第一步</h3>
-        <p>约 10 分钟。先用 3＋8＝5＋6 说明“和相等”为什么不足以推出“逐项相等”。然后不看答案做第 24（3）问：先写 ∠DBA＝∠CAE 的由来，再画 U、V，把 EA、EC 放到同一角的两条边上。用自己的话说明为什么一段较短时，另一段也必须较短。</p>
-        <p>过关标准：能排除“较短”和“较长”两种可能，并从两点重合推出目标边相等。完整证明没想通时，也应先在答卷上留下已经证明的等角。</p>
+        <h3 id="practice-part-3">练习三　把等长改成一条更长</h3>
+        <p>保留第 24（3）问的点序和角条件。若 BD＋DA＞EA＋EC，比较 BD 与 EA、DA 与 EC 的大小，并说明理由。</p>
+        <details><summary>提示：哪张假设图满足新的条件？</summary><p>仍取 DU＝EA、DV＝EC。把新的条件写成 DB＋DA 与 DU＋DV 的关系。</p></details>
+        <details><summary>核对逆向推理</summary><p>由上题的等角和 SAS，若 U 与 B 不重合，UV∥BA。和不相等，故两点不能重合。若 U 越过 B，则 V 也越过 A，右边的和反而更大。故 U、V 都在里面，BD＞EA 且 DA＞EC。</p></details>
+        <p class="note">过关标准：能解释平行线为什么让两段同时变长或变短，不能只凭总和拆成两组不等式。</p>
       </div>
       <div class="block">
-        <h3 id="practice-part-4">怎样查出空白的真正原因</h3>
-        <p>隔一天，不看讲评限时重做两道末问，记下开始时间和第一行有效关系。若空白，再分别给一句提示：“把 AX、XD 当作底”“先比较 ∠DBA 与 ∠CAE”。提示后能独立完成，下一轮练识别入口；有提示仍做不出，回练等高面积比或平行线截两边；不限时能做、限时反复留白，再调整时间分配。</p>
-        <p>考场可先圈出直接作答题，证明题若暂时卡住就先写已证关系、给末问留回看时间。下一套卷自查两项：有无直接从外角跳到目标角，有无把能独立证明的一步留在草稿上。</p>
+        <h3 id="practice-part-4">复测时记下第一行</h3>
+        <p>隔一天，用 5、8、10 分钟分别重做上面三问，记录第一行有效推理和是否看过提示。提示后能做完，就练习识别第一步；提示后仍卡住，回到对应的图找底和高，或找出两组等角。不限时能做完、限时反复留白，再调整做题顺序。</p>
       </div>
     </section>
     <nav class="tools" aria-label="下一轮练习"><a href="../../grade8-midterm-geometry-c/">订正完成，开始第三套几何练习 →</a></nav>
   </main>
+  <script>
+    const slider = document.querySelector('#ratio-k');
+    slider.addEventListener('input', () => {
+      const k = Number(slider.value);
+      const middle = k + 1;
+      const result = k * middle;
+      document.querySelector('#k-label').value = k;
+      document.querySelector('#ratio-result').textContent =
+        `S(DBX) 为 1 份，S(CBX) 为 ${middle} 份，S(ABX) 为 ${result} 份。AX∶XD＝${result}∶1。`;
+    });
+    let previouslyClosed = [];
+    window.addEventListener('beforeprint', () => {
+      previouslyClosed = Array.from(document.querySelectorAll('details:not([open])'));
+      previouslyClosed.forEach(item => item.open = true);
+    });
+    window.addEventListener('afterprint', () => {
+      previouslyClosed.forEach(item => item.open = false);
+    });
+  </script>
 </body>
 </html>

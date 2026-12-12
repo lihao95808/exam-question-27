@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="255" height="205" viewBox="0 0 255 205">
+  <polygon fill="#b4e3d3" points="20.00,178.00 66.00,72.00 166.00,178.00"/>
+  <polygon fill="#f7d8ae80" points="20.00,178.00 88.08,21.12 236.08,178.00"/>
+  <polyline fill="none" stroke="#253d36" stroke-width="1.8" stroke-linejoin="round" points="20.00,178.00 66.00,72.00 166.00,178.00"/>
+  <polyline fill="none" stroke="#253d36" stroke-width="1.8" stroke-linejoin="round" points="20.00,178.00 166.00,178.00"/>
+  <polyline fill="none" stroke="#147765" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="5 4" points="66.00,72.00 88.08,21.12"/>
+  <polyline fill="none" stroke="#147765" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="5 4" points="166.00,178.00 236.08,178.00"/>
+  <polyline fill="none" stroke="#a44e26" stroke-width="1.8" stroke-linejoin="round" points="88.08,21.12 236.08,178.00"/>
+
+  <circle cx="20.00" cy="178.00" r="2.25" fill="#193d36"/>
+  <text x="15.00" y="195.00" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="17" font-style="italic" stroke="white" stroke-width="2.5" paint-order="stroke" fill="#142d27">D</text>
+  <circle cx="66.00" cy="72.00" r="2.25" fill="#193d36"/>
+  <text x="56.00" y="68.00" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="17" font-style="italic" stroke="white" stroke-width="2.5" paint-order="stroke" fill="#142d27">B</text>
+  <circle cx="166.00" cy="178.00" r="2.25" fill="#193d36"/>
+  <text x="168.00" y="195.00" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="17" font-style="italic" stroke="white" stroke-width="2.5" paint-order="stroke" fill="#142d27">A</text>
+  <circle cx="88.08" cy="21.12" r="2.25" fill="#193d36"/>
+  <text x="76.08" y="21.12" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="17" font-style="italic" stroke="white" stroke-width="2.5" paint-order="stroke" fill="#142d27">U</text>
+  <circle cx="236.08" cy="178.00" r="2.25" fill="#193d36"/>
+  <text x="237.08" y="195.00" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="17" font-style="italic" stroke="white" stroke-width="2.5" paint-order="stroke" fill="#142d27">V</text>
+</svg>
