@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="八年级上学期数学期中几何综合题（四）考后讲评。含分项得分、几何证明与订正。">
+  <title>考后讲评 · 期中几何综合题（四）</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #202925;
+      --green: #235b50;
+      --muted: #53635b;
+      --line: #d2dcd5;
+      --tint: #f1f5f2;
+      --sans: "Microsoft YaHei","PingFang SC",sans-serif;
+      --serif: "Noto Serif SC","Songti SC","SimSun",serif;
+    }
+    * { box-sizing: border-box; }
+    html { background: #edf0ed; }
+    body { margin: 0; color: var(--ink); font: 17px/1.83 var(--serif); }
+    a { color: var(--green); text-underline-offset: .22em; }
+    a:hover { text-decoration-thickness: 2px; }
+    :focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+    .tools, main { width: min(100%, 900px); margin-inline: auto; }
+    .tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 14px 0; font: 14px/1.5 var(--sans); }
+    .tools button { margin-left: auto; padding: 8px 16px; border: 1px solid var(--green); border-radius: 4px; color: white; background: var(--green); font: inherit; cursor: pointer; }
+    main { margin-bottom: 42px; padding: 38px 58px 48px; border-top: 5px solid var(--green); background: white; box-shadow: 0 2px 14px #22352a12; }
+    header { padding-bottom: 20px; border-bottom: 2px solid var(--ink); }
+    .term { margin: 0; color: var(--green); font: 15px/1.6 var(--sans); letter-spacing: .06em; }
+    h1 { margin: 5px 0 0; font-size: clamp(32px,4vw,44px); line-height: 1.4; letter-spacing: .04em; }
+    .contents { margin-top: 15px; }
+    .contents ol { display: flex; flex-wrap: wrap; gap: 6px 24px; margin: 0; padding: 0; list-style: none; }
+    .contents a { font: 14px/1.55 var(--sans); }
+    section { margin-top: 32px; scroll-margin-top: 16px; }
+    h2 { margin: 0 0 9px; padding-bottom: 7px; border-bottom: 1px solid var(--line); font-size: clamp(23px,3vw,28px); line-height: 1.48; }
+    .intro { margin: 0 0 17px; color: var(--muted); font: 15px/1.75 var(--sans); }
+    .block { margin: 18px 0 0; }
+    .block::after { content: ""; display: block; clear: both; }
+    h3 { margin: 0 0 5px; color: var(--green); font: 600 18px/1.65 var(--sans); }
+    .block p { margin: 5px 0; overflow-wrap: anywhere; }
+    table { border-collapse: collapse; width: 100%; margin: 12px 0; text-align: left; font: 15px/1.65 var(--sans); }
+    th, td { padding: 8px 10px; border: 1px solid #bdcac1; vertical-align: top; overflow-wrap: anywhere; }
+    th { color: var(--green); background: var(--tint); }
+    tbody th { color: var(--ink); font-weight: normal; background: #fafbf9; }
+    .scores th:first-child, .scores :is(td,th):nth-child(2) { white-space: nowrap; }
+    .scores td:nth-child(2), .scores thead th:nth-child(2) { text-align: center; }
+    figure { float: right; width: 200px; margin: 3px 0 12px 22px; padding: 8px; text-align: center; border: 1px solid var(--line); }
+    figure img { display: block; width: 100%; height: auto; max-height: 175px; }
+    figcaption { margin-top: 4px; color: var(--muted); font: 12px/1.5 var(--sans); }
+    @media (max-width: 940px) {
+      .tools { padding: 10px 16px; }
+      main { margin-bottom: 0; padding: 26px clamp(16px,5vw,46px) 36px; }
+    }
+    @media (max-width: 640px) {
+      body { font-size: 16px; }
+      section { margin-top: 25px; }
+      table { font-size: 14px; }
+      th, td { padding: 6px; }
+      figure { float: none; width: min(100%, 210px); margin: 9px auto 12px; }
+    }
+    h2, h3 { scroll-margin-top: 1em; }
+    .formula { padding: 9px 14px; background: var(--tint); border-left: 3px solid var(--green); }
+    .note { font: 15px/1.75 var(--sans); color: var(--muted); }
+    .diagrams { display:grid; gap:12px; margin:16px 0; }
+    .three { grid-template-columns:repeat(3, minmax(0,1fr)); }
+    .two { grid-template-columns:repeat(2, minmax(0,1fr)); }
+    .diagrams figure { width:auto; float:none; margin:0; }
+    .diagrams figcaption { font-size:14px; }
+    .two img { max-height:150px; }
+    .experiment { margin-top:14px; background:var(--tint); padding:14px 18px; font:15px/1.7 var(--sans); }
+    input[type=range] { width:100%; margin:10px 0; accent-color:var(--green); }
+    summary { color: var(--green); cursor:pointer; font:600 16px/1.6 var(--sans); padding:8px 0; }
+    details { border-bottom:1px solid var(--line); }
+    details[open] { padding-bottom:8px; }
+    .tools[aria-label="下一轮练习"] a { padding:10px 16px; color:white; background:var(--green); text-decoration:none; border-radius:4px; }
+    @media screen and (max-width:640px) {
+      .diagrams { grid-template-columns:1fr; }
+      .diagrams figure { padding:10px; }
+      .diagrams img { max-height:185px; }
+      .scores { font-size:13px; }
+      .scores :is(th,td) { padding:6px 4px; }
+    }
+    @page { size: A4; margin: 15mm 16mm; }
+    @media print {
+      html { background: white; }
+      body { color: black; font-size: 11.5pt; line-height: 1.5; }
+      .tools, .contents, .experiment, header .intro, section .intro a { display: none; }
+      .diagrams { margin:2mm 0; gap:3mm; break-inside:avoid; }
+      .diagrams img { max-height:33mm; }
+      .two img { max-height:30mm; }
+      .diagrams figcaption, .note { font-size:10pt; }
+      .formula {padding:1.5mm 3mm;}
+      a {text-decoration:none;color:inherit}
+      summary {font-size:10.5pt; padding:1mm 0}
+      details {break-inside:avoid}
+      details[open] {padding-bottom:0}
+      section[aria-labelledby="practice"] {font-size:11pt;line-height:1.42}
+      section[aria-labelledby="practice"] .block {margin-top:2mm}
+      section[aria-labelledby="practice"] .block p {margin:.7mm 0}
+      details::details-content {content-visibility:visible}
+      .block, .diagrams {print-color-adjust:exact}
+      h3 {line-height:1.35}
+      main { width: auto; max-width: none; border: 0; margin: 0; padding: 0; box-shadow: none; }
+      header { padding-bottom: 2.5mm; }
+      .term { font-size: 10pt; }
+      h1 { margin-top: 0; font-size: 23pt; }
+      section { margin-top: 4mm; }
+      section+section { break-before: page; margin-top: 0; }
+      h2, h3 { break-after: avoid; }
+      h2 { font-size: 17pt; margin-bottom: 1.8mm; padding-bottom: 1.5mm; }
+      h3 { font-size: 13pt; margin-bottom: 1mm; }
+      .intro { margin: 0 0 2mm; color: #37453c; font-size: 11.5pt; }
+      .block { margin-top: 3mm; }
+      .block p { margin: 1.2mm 0; widows: 2; orphans: 2; }
+      table { margin: 2mm 0; font-size: 11pt; }
+      th, td { padding: 1mm 1.8mm; }
+      thead { display: table-header-group; }
+      tr, figure { break-inside: avoid; }
+      figure { width: 47mm; margin: 1mm 0 2mm 3.5mm; padding: 1mm; }
+      figure img { max-height: 36mm; }
+      figcaption { margin-top: .5mm; font-size: 8.5pt; }
+    }
+  </style>
+</head>
+<body>
+<nav class="tools" aria-label="讲评操作"><a href="../../../">试卷首页</a><a href="../">第四套原题</a><a href="../../grade8-midterm-geometry-e/">第五套练习</a><button onclick="window.print()">打印讲评</button></nav>
+<main>
+<header>
+<p class="term">八上期中数学　/　G8-GEO-04　/　考后讲评</p>
+<h1>第四套几何订正　15 / 22</h1>
+<nav class="contents" aria-label="讲评目录"><ol><li><a href="#score">分数明细</a></li><li><a href="#angles">交点与外角</a></li><li><a href="#area">阴影面积</a></li><li><a href="#sum">角的和差</a></li><li><a href="#proof">全等证明</a></li><li><a href="#practice">独立过关</a></li></ol></nav>
+</header>
+<section aria-labelledby="score">
+<h2 id="score">这 7 分，先从哪里找回来？</h2>
+<div class="block">
+<p>你在第 24（3）问找到了一条更短的路，用两个直角三角形就证出了 AB＝AC。另有两问，你已经算出了正确的中间角，只差把它换成题目问的角。先把这两处各补一句，再集中练占 4 分的面积题。</p>
+<table class="scores"><thead><tr><th>小问</th><th>得分</th><th>卷面证据与给分依据</th></tr></thead><tbody>
+<tr><th><a href="#angles">23（1）</a></th><td>2 / 2</td><td>全等条件 1 分，全等及对应边角 1 分。第二个结论写在下一问开头，已计入。</td></tr>
+<tr><th><a href="#angles">23（2）</a></th><td>3 / 4</td><td>认出 P 处外角、类推另两角、判定等边各 1 分。写出了 ∠CPD＝60°，漏答 ∠APC。</td></tr>
+<tr><th><a href="#area">23（3）</a></th><td>0 / 4</td><td>写了 5/7，应为 15/19。本问只按结果计分。</td></tr>
+<tr><th><a href="#sum">24（1）</a></th><td>2 / 2</td><td>直接写出 DE＝23，正确，无需写过程。</td></tr>
+<tr><th><a href="#sum">24（2）</a></th><td>3 / 4</td><td>角关系、全等、等腰求角各 1 分。已得 20°，最后答成 160°。</td></tr>
+<tr><th><a href="#proof">24（3）</a></th><td>5 / 6</td><td>直角三角形证 AB＝AC 得 4 分。最后一组全等的选取与对应结论得 1 分。把 AN 写成 CN，重复使用同一错误只扣 1 分。</td></tr>
+</tbody></table>
+<p class="formula"><strong>第 23 题　5 / 10　　第 24 题　10 / 12</strong><br>2＋3＋0＋2＋3＋5＝15。反算核对，22－（1＋4＋1＋1）＝15。</p>
+</div>
+<div class="block"><h3>合上答案，先试着回答三个问题</h3>
+<p>① 站在 P 点，射线 PD 换成 PA，原来 60° 的角变成多少度？</p>
+<p>② 阴影是四边形，能不能找到一个与它等积的三角形？</p>
+<p>③ 从 A 走到 C，先到 N 再到 C。走完全程减掉最后一段，剩下的是哪段？</p>
+<p class="note">按第四套原评分细则复核。直接写出题只看结果，证明题接受等价方法。下面的步骤也供订正时使用。</p></div>
+</section>
+<section aria-labelledby="angles"><h2 id="angles">23（1）与（2）　交点处的 60° 和 120°</h2>
+<div class="diagrams two"><figure><img src="../23-1.svg" alt="等边三角形三边上截取相等线段"><figcaption>图 1　配对 AC 与 CB、CD 与 BF</figcaption></figure><figure><img src="../23-2.svg" alt="A、R、P、D 共线，C、P、Q、F 共线"><figcaption>图 2　PA 与 PD 反向，PR 与 PA 同向</figcaption></figure></div>
+<div class="block"><h3>（1）2 / 2　先把对应顶点排好</h3>
+<p><strong>第 1 分。</strong>△ABC 是等边三角形，故 CB＝AC，∠CBF＝∠ACD＝60°。又 BF＝CD，两组边及其夹角分别相等。</p>
+<p><strong>第 2 分。</strong>由边角边（SAS），△CBF≌△ACD。按 C↔A、B↔C、F↔D 读出 CF＝AD，∠BCF＝∠CAD。你在下一问补出了角相等，建议以后在本问末尾一次写齐。</p></div>
+<div class="block"><h3>（2）3 / 4　沿用你的外角法，补上漏掉的目标角</h3>
+<p>设 ∠CAD＝u。由（1）知 ∠BCF＝u。同理，BA＝AC、AE＝CD，∠BAE＝∠ACD＝60°，所以 △BAE≌△ACD（SAS），∠ABE＝u。注意全等式左边的顺序是 B、A、E。</p>
+<p><strong>① P 处外角，得 1 分。</strong>∠CAP＝u，∠ACP＝60°－u。三角形的一个外角等于与它不相邻的两个内角之和。因此 ∠QPR＝∠CAP＋∠ACP＝60°。</p>
+<p class="formula"><strong>② 补回 1 分。</strong>你写的 ∠CPD＝∠APF＝60° 是正确的对顶角关系。题目点名的是 ∠APC。因 A、P、D 共线，∠APC＋∠CPD＝180°，所以 <strong>∠APC＝120°</strong>。</p>
+<p><strong>③ 另两处外角，得 1 分。</strong>∠CBQ＝60°－u，∠BCQ＝u，所以 ∠RQP＝∠CBQ＋∠BCQ＝60°。同理 ∠BAR＝60°－u，∠ABR＝u，故 ∠PRQ＝60°。</p>
+<p><strong>④ 形状，得 1 分。</strong>△PQR 三个角均为 60°。由等角对等边，三边相等，所以它是等边三角形。</p>
+<p class="note">卷面中间一行要改写成 ∠ACP＝∠BAR＝∠CBQ＝60°－u。∠BRA 和 ∠CQB 的顶点在 R、Q，都是 120°。后面你已正确指明三个外角并写出相同角和，本次按这一完整思路计分。</p></div>
+</section>
+<section aria-labelledby="area"><h2 id="area">23（3）　把阴影换成一个三角形</h2>
+<div class="block"><figure><img src="../23-2.svg" alt="四边形 BFPD 与三角形 CDP 拼成三角形 BCF"><figcaption>沿 DP、CP 看共用的小三角形</figcaption></figure>
+<h3>0 / 4　正确结果是 15∶19</h3>
+<p>你写了 5/7，卷面没有保留计算过程。下面用每一步能检查的办法重做。用 S(X) 表示图形 X 的面积。题中 CD∶DB＝2∶3，要求 S(BFPD)∶S(ACD)。</p>
+<p><strong>先看形状。</strong>四边形很难直接找高。沿阴影补上 △CDP，恰好得到 △BCF。第（1）问已经证明 △BCF 与 △ACD 全等，所以它们面积相等。</p></div>
+<div class="block"><h3>第一步　等面积减去同一块</h3>
+<p class="formula">S(BFPD)＝S(BCF)－S(CDP)<br>＝S(ACD)－S(CDP)＝<strong>S(ACP)</strong>。</p>
+<p>现在只需求 S(ACP) 和 S(CDP)。这两块合起来恰好是分母 S(ACD)。</p></div>
+<div class="block"><h3>第二步　把小块定为 4 份，算出 10 份</h3>
+<p>由三角形面积公式 S＝底×高÷2，可知同高三角形面积之比等于底边之比。△BCP、△DCP 的顶点都是 P，两底在直线 BC 上，高相同。注意 BC 是整条边，BC∶CD＝(2＋3)∶2＝5∶2。</p>
+<p>只求比值，可以任选一份的大小。取 S(CDP)＝4 份，便有 S(BCP)＝4×5÷2＝<strong>10 份</strong>。选 4 是为了两次除以 2 时都方便。</p></div>
+<div class="block"><h3>第三步　从整条 CF 换到 CP，算出 15 份</h3>
+<p>BF＝CD，AB＝BC，所以 AF∶FB＝3∶2。以 AF、FB 为底，顶点都是 C，得 S(ACF)∶S(BCF)＝3∶2。</p>
+<p>再把底换个方向看。对顶点 A，底从 CF 换成 CP，高不变。对顶点 B 也一样。两个面积都乘了同一个数 CP/CF，它们的比仍是 3∶2。</p>
+<p class="formula">S(ACP)＝10×3÷2＝<strong>15 份</strong>。<br>S(ACD)＝15＋4＝<strong>19 份</strong>。于是所求比为 <strong>15∶19</strong>。</p>
+<p><strong>验算。</strong>阴影占 15 份，加上小块的 4 份，刚好是全等三角形的 19 份。订正时先说清两个“同高”各是哪条底边，再写算式。</p></div>
+</section>
+
+<section aria-labelledby="sum"><h2 id="sum">24（1）与（2）　用整角检查答案</h2>
+<div class="block">
+<figure><img src="../24-1.svg" alt="D、A、E 依次共线，B、C 在同侧"><figcaption>图 1　找一条与 AE 相等的边</figcaption></figure>
+<h3>（1）2 / 2　DE＝23</h3>
+<p>你直接写对了。若要解释，先看 △ABD 的周长 36 中能不能凑出 DE。因为 AB＝AC、∠BAC＝60°，两底角均为 60°，所以 AB＝BC＝13。</p>
+<p>在平角 DAE 中，∠DAB＋60°＋∠CAE＝180°。在 △DBA 中，∠DAB＋60°＋∠DBA＝180°。两式相减得 ∠DBA＝∠CAE。</p>
+<p>又 ∠BDA＝∠AEC，AB＝CA。两角及其中一个角的对边对应相等，故 △DBA≌△EAC（AAS），因此 BD＝AE。</p>
+<p class="formula">DE＝AD＋AE＝AD＋BD＝36－AB＝<strong>23</strong>。</p></div>
+<div class="block">
+<figure><img src="../24-2.svg" alt="A、D、E 依次共线，N 位于 DB 上，AN 在角 BAD 内"><figcaption>图 2　在 A 点依次读 AB、AN、AE、AC</figcaption></figure>
+<h3>（2）3 / 4　为什么 160° 一定过大？</h3>
+<p>∠BAN 和 ∠EAC 都在 40° 的 ∠BAC 内，互不重叠。它们的和一定小于 40°。这条检查只花几秒，就能排除 160°。</p>
+<p><strong>第 1 分，找等角。</strong>∠ADB＝180°－∠BDE＝140°＝∠AEC。由 ∠BAC＝40° 和 △ACE 内角和，∠BAD＝40°－∠EAC＝∠ACE。</p>
+<p><strong>第 2 分，换等边。</strong>已知 AB＝AC，由 AAS 得 △ABD≌△CAE。所以 AD＝CE。又 DN＝CE，故 AD＝DN。</p>
+<p><strong>第 3 分，求底角。</strong>因 N 在线段 DB 上，∠ADN＝140°。在等腰 △ADN 中，两底角相等，所以 ∠DAN＝∠AND＝（180°－140°）÷2＝20°。你已正确写到这里。</p>
+<p class="formula"><strong>补回第 4 分。</strong>从 AB 转到 AC，依次是 ∠BAN、∠NAD、∠EAC。<br>∠BAN＋∠EAC＝∠BAC－∠NAD＝40°－20°＝<strong>20°</strong>。</p>
+<p><strong>顺着你的思路验一次。</strong>NB 与 ND 反向，160° 是 ∠ANB。△ABN 的另外两个内角之和是 180°－160°＝20°。由全等知 ∠ABN＝∠ABD＝∠CAE，所以这两个内角的和才是题目所求。</p></div>
+</section>
+<section aria-labelledby="proof"><h2 id="proof">24（3）　保留你的短证法，修好最后一步</h2>
+<div class="block"><figure><img src="../24-3.svg" alt="直角三角形 BPA、AQC 及对应分点 M、N"><figcaption>图 3　先读 A—M—B，再读 A—N—C</figcaption></figure>
+<h3>5 / 6　从 BN＝CM 倒推需要的条件</h3>
+<p>BN 在 △BAN 里，CM 在 △CAM 里。这两个三角形在 A 处的夹角相等。若能证 BA＝CA、AN＝AM，就能用边角边。题目给了 BM＝CN，说明一旦得到 AB＝AC，就能相减得到第二对等边。</p>
+<p>你直接看到了 AB 和 AC 是两个小直角三角形的斜边，省掉了一轮大三角形全等。这条路线可以拿满分。</p></div>
+<div class="block"><h3>前 4 分　把你的证明写完整</h3>
+<p><strong>①</strong> BP⊥DA，AQ⊥EC，所以 ∠BPA＝∠AQC＝90°。已知 BP＝AQ。</p>
+<p><strong>②</strong> P 在 DA 上，由平角 DAE 得 ∠BAP＝∠BAD＝180°－α－∠CAE。Q 在 EC 上，由 △ACE 的内角和得 ∠ACQ＝∠ACE＝180°－α－∠CAE。于是 ∠BAP＝∠ACQ。</p>
+<p><strong>③</strong> 两个等角的对边 BP、AQ 对应相等，故 △BPA≌△AQC（角角边，AAS）。对应点是 B↔A、P↔Q、A↔C。</p>
+<p><strong>④</strong> 全等三角形的对应边相等，故 <strong>AB＝AC</strong>。</p></div>
+<div class="block"><h3>最后 2 分　哪里断了，怎样接上？</h3>
+<p>卷面写了“CN＝AC－CN”，接着用“AM＝CN”来证全等。前一句意味着 AC＝2CN，题目没有给 N 是中点。即使 AM＝CN，也不能用它作 △BAN 中的 AN。</p>
+<p class="formula"><strong>⑤ 应补的 1 分。</strong>AB＝AM＋MB，AC＝AN＋NC。因为 AB＝AC，BM＝CN，所以<br><strong>AM＝AB－BM＝AC－CN＝AN</strong>。</p>
+<p><strong>⑥ 已得的 1 分。</strong>∠BAN＝∠CAM（都是 ∠BAC），又 BA＝CA、AN＝AM，所以 △BAN≌△CAM（SAS），从而 <strong>BN＝CM</strong>。你选对了最后一组三角形的对应关系和结论，这里承接上一步给分，完整证明仍须补上第⑤步。</p>
+<p class="note">考场自查时用手指沿线段走一遍。再把全等式竖排，同一列必须是一对对应顶点。</p></div>
+</section>
+<section aria-labelledby="practice"><h2 id="practice">独立过关　12 分钟订正练习</h2>
+<p class="intro">先盖住讲评，在白纸上作答，再展开核对。每道都要能说出理由。</p>
+<div class="block"><h3>1　认准射线 · 2 分钟</h3>
+<p>两条直线 AD、CF 交于 P，点序为 A、P、D 和 C、P、F。若 ∠CPD＝68°，求 ∠APF 和 ∠APC。</p>
+<details><summary>核对角名和理由</summary><p>∠APF＝68°（对顶角），∠APC＝180°－68°＝112°（邻补角）。两条射线都反向时角不变，只反向一条时角互补。</p></details></div>
+<div class="block"><h3>2　换面积 · 5 分钟</h3>
+<p>沿用第 23 题图 2，改成 CD∶DB＝3∶4。求阴影与 △ACD 的面积比。先独立试做，卡住再看提示。</p>
+<details><summary>只看第一步</summary><p>给阴影补上 △CDP，想一想哪个全等三角形也能减去这块。取 S(CDP)＝9 份。</p></details>
+<details><summary>核对每一份面积</summary><p>S(BCP)＝9×7÷3＝21。AF∶FB＝4∶3，故 S(ACP)＝21×4÷3＝28。S(ACD)＝28＋9＝37。所求为 28∶37。过关要求是能解释为什么两个面积同时乘 CP/CF 后比值不变。</p></details></div>
+<div class="block"><h3>3　给角和估范围 · 2 分钟</h3>
+<p>沿用第 24（2）问图形，若 ∠BAC＝∠BDE＝46°，∠AEC＝134°，其他条件不变，求 ∠BAN＋∠EAC。</p>
+<details><summary>先写范围，再核对计算</summary><p>和小于 46°。仍有 AD＝DN，故 ∠DAN＝（180°－134°）÷2＝23°，所求为 46°－23°＝23°。若得到 157°，回图上找 ∠ANB。</p></details></div>
+<div class="block"><h3>4　补齐全等条件 · 3 分钟</h3>
+<p>沿用第 24（3）问的分点位置。若 AB＝AC＝13，BM＝CN＝5，写出 AM、AN 并证明 BN＝CM。</p>
+<details><summary>核对对应边和夹角</summary><p>AM＝13－5＝8，AN＝13－5＝8。BA＝CA，∠BAN＝∠CAM，AN＝AM，故 △BAN≌△CAM（SAS），因此 BN＝CM。写成 AM＝CN 就会得到 8＝5，代数值能帮你抓住线段名的错误。</p></details></div>
+<div class="block"><h3>明天再测一遍</h3>
+<p>不看提示重写四个失分点。能认准目标角、说明两次面积比、先估角和范围、写对剩余线段，才算掌握。若面积题看提示能做，下一次只练第一步；若仍算不通，就在图上分别标出两组底和高。</p>
+<p class="note">最后留 1 分钟检查。圈题目所求，逐字对照末行，再看角的范围与线段端点。</p></div>
+<nav class="tools" aria-label="下一轮练习"><a href="../../grade8-midterm-geometry-e/">开始第五套 · 35 分钟</a><a href="../">返回第四套原题</a></nav>
+</section></main>
+<script>
+let closedBeforePrint = [];
+window.addEventListener('beforeprint', () => {
+  closedBeforePrint = Array.from(document.querySelectorAll('details:not([open])'));
+  closedBeforePrint.forEach(item => item.open = true);
+});
+window.addEventListener('afterprint', () => closedBeforePrint.forEach(item => item.open = false));
+</script>
+</body></html>

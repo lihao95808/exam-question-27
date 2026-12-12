@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="八年级上学期数学期中几何平行卷（五），两道综合题，共22分，支持A4打印。">
+  <title>八年级上学期数学 · 期中几何综合题（五）</title>
+  <style>
+    :root {color-scheme: light; --ink:#202925; --green:#235b50; --faint:#d2dcd5; --sans:"Microsoft YaHei","PingFang SC",sans-serif}
+    * {box-sizing:border-box}
+    body {margin:0; color:var(--ink); background:#edf0ed; font:17px/1.75 "Noto Serif SC","Songti SC","SimSun",serif}
+    nav {max-width:900px; margin:auto; padding:14px 0; display:flex; flex-wrap:wrap; gap:8px 14px; align-items:center; font:14px var(--sans)}
+    nav a:first-child {margin-right:auto}
+    nav a {color:var(--green); text-underline-offset:4px}
+    button {border:1px solid var(--green); background:var(--green); color:white; padding:9px 17px; border-radius:4px; font:inherit; cursor:pointer}
+    main {max-width:900px; margin:0 auto 42px; padding:46px 58px 55px; background:white; border-top:5px solid var(--green); box-shadow:0 2px 14px #22352a12}
+    header {padding-bottom:18px; border-bottom:2px solid var(--ink)}
+    .term,.meta,figcaption,.points,.score,footer {font-family:var(--sans)}
+    .term {margin:0; color:var(--green); font-size:15px; letter-spacing:.08em}
+    h1 {font-size:clamp(30px,4vw,42px); letter-spacing:.06em; margin:3px 0 10px; line-height:1.4}
+    .meta {margin:0; font-size:14px}
+    .record {display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; margin:15px 0}
+    .student {display:flex; flex-wrap:wrap; gap:18px; font-size:15px}
+    .blank {display:inline-block; width:5em; border-bottom:1px solid var(--ink)}
+    table {border-collapse:collapse; text-align:center; font:12px/1.4 var(--sans)}
+    th,td {border:1px solid #b7c2bb; padding:4px 10px; min-width:45px}
+    th {background:#f1f5f2; font-weight:500}
+    .instructions {margin:0 0 23px; font-size:15px}
+    h2 {display:flex; flex-wrap:wrap; align-items:baseline; gap:12px; margin:0 0 12px; padding:0 0 7px; font-size:22px; border-bottom:1px solid var(--faint)}
+    h2 .num {font:600 26px Georgia,serif; color:var(--green)}
+    .score {margin-left:auto; font-size:14px; font-weight:500}
+    .statement {margin:0 0 16px}
+    section+section {margin-top:34px}
+    .part {margin:18px 0; break-inside:avoid}
+    .with-fig {display:grid; grid-template-columns:minmax(0,1fr) 218px; gap:10px 22px; align-items:start}
+    .part p {margin:0}
+    .points {color:#4c5f53; font-size:13px; white-space:nowrap}
+    i {font-family:"Times New Roman",serif; font-size:1.06em}
+    .frac {display:inline-flex; flex-direction:column; text-align:center; line-height:1.1; vertical-align:middle; padding:0 .13em}
+    .frac i:first-child {border-bottom:1px solid currentColor}
+    figure {margin:0; text-align:center; break-inside:avoid}
+    figure img {display:block; width:100%; max-height:187px; object-fit:contain}
+    figcaption {margin-top:3px; color:#56635a; font-size:12px}
+    .work {margin-top:6px}
+    .work span {display:block; height:27px; border-bottom:1px dotted #bec8c0}
+    .answer {display:inline-block; width:7em; border-bottom:1px solid}
+    footer {margin-top:30px; border-top:1px solid var(--faint); padding-top:8px; text-align:right; color:#5c685f; font-size:12px}
+    @media(max-width:940px) {nav {padding:10px 16px} main {margin:0 auto; padding:28px clamp(16px,5vw,46px)}}
+    @media(max-width:640px) {
+      body {font-size:16px} .with-fig {grid-template-columns:1fr} .with-fig>div {display:contents}
+      .with-fig figure {grid-row:2; max-width:240px; width:100%; margin:3px auto}
+      .with-fig .work {grid-row:3} h2 {font-size:19px} .part {margin:19px 0}
+    }
+    .handoff {border-top:1px solid var(--faint);padding-top:14px;margin-top:30px}
+    .handoff h2 {border:0;font-size:18px;margin:0 0 4px;padding:0}
+    .handoff p {margin:0;font-size:15px}
+    @page {size:A4; margin:15mm 17mm}
+    @media print {
+      body {background:white; color:black; font-size:12pt; line-height:1.6}
+      nav,.handoff {display:none} main {margin:0; width:100%; max-width:none; border:0; padding:0; box-shadow:none}
+      h1 {font-size:25pt} .term {font-size:11pt} .instructions {margin-bottom:5mm}
+      .with-fig {display:grid; grid-template-columns:minmax(0,1fr) 51mm; gap:5mm}
+      .with-fig>div {display:block} .with-fig figure {grid-row:auto; width:100%; margin:0}
+      h2 {font-size:16pt} .part {margin:4mm 0} .work span {height:8mm}
+      section:first-of-type .work span {height:7mm}
+      section:first-of-type .part {margin:3mm 0}
+      section+section {break-before:page; margin:0} figure img {max-height:44mm}
+      .points,.score,figcaption {color:black} footer {margin-top:6mm}
+    }
+  </style>
+</head>
+<body>
+  <nav aria-label="试卷操作"><a href="../../">试卷首页</a><a href="../grade8-midterm-geometry-d/">第四套原题</a><a href="../grade8-midterm-geometry-d/review/">第四套讲评</a><button type="button" onclick="window.print()">打印试卷</button></nav>
+  <main>
+    <header><p class="term">初二上学期 · 期中数学考试专项练习</p><h1>期中几何综合题（五）</h1><p class="meta">第 5 套　／　卷号 G8-GEO-05　／　共 2 题　／　满分 22 分　／　建议用时 35 分钟</p></header>
+    <div class="record">
+      <div class="student"><span>班级 <span class="blank"></span></span><span>姓名 <span class="blank"></span></span></div>
+      <table aria-label="得分栏"><thead><tr><th>题号</th><th>23</th><th>24</th><th>总分</th></tr></thead><tbody><tr><th>得分</th><td></td><td></td><td></td></tr></tbody></table>
+    </div>
+    <p class="instructions">除注明“直接写出”的小问外，请写出推理过程。图形仅供参考。</p>
+    <section aria-labelledby="q23">
+      <h2 id="q23"><span class="num">23</span>三线相交与三角形面积<span class="score">10 分</span></h2>
+      <p class="statement">在等边三角形 <i>ABC</i> 中，点 <i>D、E、F</i> 分别在边 <i>BC、CA、AB</i> 的内部，<i>CD＝AE＝BF</i>，且 <i>CD＜DB</i>。</p>
+      <div class="part with-fig"><div>
+        <p>（1）如图 1，连接 <i>AD、CF</i>。求证 <i>AD＝CF</i>，且 ∠<i>CDA</i>＝∠<i>BFC</i>。<span class="points">（2 分）</span></p>
+        <div class="work" aria-label="第1问作答区"><span></span><span></span><span></span></div>
+      </div><figure><img src="23-1.svg" alt="三边上的等长线段 CD、AE、BF 已用相同刻痕标出。"><figcaption>第 23 题　图 1</figcaption></figure></div>
+      <div class="part with-fig"><div>
+        <p>（2）如图 2，再连接 <i>BE</i>。设 <i>AD</i> 与 <i>CF</i> 交于 <i>P</i>，<i>CF</i> 与 <i>BE</i> 交于 <i>Q</i>，<i>BE</i> 与 <i>AD</i> 交于 <i>R</i>。沿三条线段，点的顺序分别为 <i>A、R、P、D</i>，<i>C、P、Q、F</i> 和 <i>B、Q、R、E</i>。求 ∠<i>BRA</i> 的度数，并判断 △<i>PQR</i> 的形状，说明理由。<span class="points">（4 分）</span></p>
+        <div class="work" aria-label="第2问作答区"><span></span><span></span><span></span><span></span></div>
+      </div><figure><img src="23-2.svg" alt="三条连线围出三角形 PQR，虚线 BP 围出阴影三角形 ABP。"><figcaption>第 23 题　图 2</figcaption></figure></div>
+      <div class="part"><p>（3）在图 2 中，连接 <i>BP</i>。若 <i>CD∶DB＝1∶2</i>，△<i>ABC</i> 的面积为 63，直接写出阴影 △<i>ABP</i> 的面积。<span class="points">（4 分）</span></p>
+        <p>答：<span class="answer"></span>。</p><div class="work" aria-label="草稿区"><span></span><span></span><span></span></div>
+      </div>
+    </section>
+    <section aria-labelledby="q24">
+      <h2 id="q24"><span class="num">24</span>等角条件下的线段与平行线<span class="score">12 分</span></h2>
+      <p class="statement">三个小问分别使用各自给出的条件。</p>
+      <div class="part with-fig"><div>
+        <p>（1）如图 1，<i>D、A、E</i> 依次共线，<i>B、C</i> 在直线 <i>DE</i> 同侧，射线 <i>AB</i> 在 ∠<i>DAC</i> 内部。已知 ∠<i>BDA</i>＝∠<i>BAC</i>＝∠<i>AEC</i>＝65°，<i>AB＝AC</i>，<i>DE＝19</i>，<i>AD＝7</i>。点 <i>M</i> 为 <i>BD</i> 的中点，直接写出 <i>BM＋CE</i> 的值。<span class="points">（2 分）</span></p>
+        <p>答：<span class="answer"></span>。</p>
+      </div><figure><img src="24-1.svg" alt="D、A、E 依次排列，B、C 在同侧，M 为 BD 的中点。"><figcaption>第 24 题　图 1</figcaption></figure></div>
+      <div class="part with-fig"><div>
+        <p>（2）如图 2，<i>A、D、E</i> 依次共线，<i>B、C</i> 在直线 <i>AE</i> 异侧，射线 <i>AE</i> 在 ∠<i>BAC</i> 内部。已知 ∠<i>BDE</i>＝∠<i>BAC</i>＝54°，∠<i>AEC</i>＝126°，<i>AB＝AC</i>。在线段 <i>DB</i> 上取点 <i>N</i>，使 <i>BN＝AD</i>，连接 <i>NE</i>。求 ∠<i>BNE</i> 的度数，并说明理由。<span class="points">（4 分）</span></p>
+        <div class="work" aria-label="第2问作答区"><span></span><span></span><span></span><span></span></div>
+      </div><figure><img src="24-2.svg" alt="点 N 在 D 与 B 之间。图中连接了 NE。"><figcaption>第 24 题　图 2</figcaption></figure></div>
+      <div class="part with-fig"><div>
+        <p>（3）如图 3，<i>D、A、E</i> 依次共线，<i>B、C</i> 在直线 <i>DE</i> 同侧，射线 <i>AB</i> 在 ∠<i>DAC</i> 内部。已知 ∠<i>BDA</i>＝∠<i>BAC</i>＝∠<i>AEC</i>＝<i>α</i>（0°＜<i>α</i>＜90°）。过 <i>A</i> 作 <i>AH⊥DB</i>，过 <i>C</i> 作 <i>CK⊥AE</i>，垂足 <i>H、K</i> 分别在线段 <i>DB、AE</i> 内，且 <i>AH＝CK</i>。分别延长 <i>AB、AC</i> 至点 <i>M、N</i>，使 <i>BM＝CN</i>。连接 <i>BC、MN</i>。求证 <i>BC∥MN</i>。<span class="points">（6 分）</span></p>
+        <div class="work" aria-label="第3问作答区"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+      </div><figure><img src="24-3.svg" alt="虚线 AH 和 CK 分别垂直于 DB 和 AE，点序为 A、B、M 和 A、C、N。"><figcaption>第 24 题　图 3</figcaption></figure></div>
+    </section>
+    <aside class="handoff" aria-label="提交本轮答卷">
+      <h2>交卷与下一轮</h2>
+      <p>在纸上按小问写出答案和证明。做完后，将清晰、完整的答卷照片或文字发到练习对话，并注明卷号 <strong>G8-GEO-05</strong>。AI 会按小问给分；未满 22 分时，结合错因发布讲评和下一套同难度练习。满分即完成本轮训练。</p>
+    </aside>
+    <footer>八年级上学期数学 · 期中几何综合题（五）</footer>
+  </main>
+</body>
+</html>

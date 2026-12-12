@@ -4,6 +4,8 @@
 
 ## 在线访问
 
+- [八上期中几何第五套练习（22 分）](https://lihao95808.github.io/exam-question-27/papers/grade8-midterm-geometry-e/)
+- [第四套批阅、满分解法与订正练习](https://lihao95808.github.io/exam-question-27/papers/grade8-midterm-geometry-d/review/)
 - [初二上学期期中数学几何专项（四），第三套同题型变式，22 分](https://lihao95808.github.io/exam-question-27/papers/grade8-midterm-geometry-d/)
 - [八上期中几何第三轮练习（22 分）](https://lihao95808.github.io/exam-question-27/papers/grade8-midterm-geometry-c/)
 - [第二轮批阅、满分解法与订正练习](https://lihao95808.github.io/exam-question-27/papers/grade8-midterm-geometry-b/review/)

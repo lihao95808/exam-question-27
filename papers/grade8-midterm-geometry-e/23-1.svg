@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="279.63" height="254.00" viewBox="0 0 279.63 254.00">
+  <g fill="none" stroke="#202e2a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="139.315,29.000 25.000,227.000 253.631,227.000 139.315,29.000"/>
+    <polyline points="139.315,29.000 177.420,227.000"/>
+    <polyline points="253.631,227.000 63.105,161.000"/>
+    <polyline points="215.526,222.500 215.526,231.500"/>
+    <polyline points="154.471,64.250 162.265,59.750"/>
+    <polyline points="47.950,196.250 40.155,191.750"/>
+  </g>
+  <g fill="#15201a">
+    <circle cx="139.315" cy="29.000" r="2.15"/>
+    <circle cx="25.000" cy="227.000" r="2.15"/>
+    <circle cx="253.631" cy="227.000" r="2.15"/>
+    <circle cx="177.420" cy="227.000" r="2.15"/>
+    <circle cx="177.420" cy="95.000" r="2.15"/>
+    <circle cx="63.105" cy="161.000" r="2.15"/>
+  </g>
+  <g font-family="Georgia, Times New Roman, serif" font-size="18" font-style="italic" text-anchor="middle" fill="#15201a" stroke="white" stroke-width="2.8" paint-order="stroke">
+    <text x="139.315" y="21.000">A</text>
+    <text x="15.000" y="239.000">B</text>
+    <text x="263.631" y="239.000">C</text>
+    <text x="177.420" y="245.000">D</text>
+    <text x="189.420" y="96.000">E</text>
+    <text x="52.105" y="161.000">F</text>
+  </g>
+</svg>
