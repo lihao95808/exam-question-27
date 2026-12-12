@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="314.00" height="240.77" viewBox="0 0 314.00 240.77">
+  <g fill="none" stroke="#202e2a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="25.000,146.583 207.926,146.583"/>
+    <polyline points="129.529,146.583 269.659,29.000 25.000,146.583 288.000,213.773 207.926,146.583"/>
+    <polyline points="25.000,146.583 209.603,79.393"/>
+  </g>
+  <g fill="#15201a">
+    <circle cx="25.000" cy="146.583" r="2.15"/>
+    <circle cx="129.529" cy="146.583" r="2.15"/>
+    <circle cx="207.926" cy="146.583" r="2.15"/>
+    <circle cx="269.659" cy="29.000" r="2.15"/>
+    <circle cx="288.000" cy="213.773" r="2.15"/>
+    <circle cx="209.603" cy="79.393" r="2.15"/>
+  </g>
+  <g font-family="Georgia, Times New Roman, serif" font-size="18" font-style="italic" text-anchor="middle" fill="#15201a" stroke="white" stroke-width="2.8" paint-order="stroke">
+    <text x="17.000" y="158.583">A</text>
+    <text x="127.529" y="164.583">D</text>
+    <text x="211.926" y="137.583">E</text>
+    <text x="275.659" y="22.000">B</text>
+    <text x="296.000" y="224.773">C</text>
+    <text x="199.603" y="77.393">N</text>
+  </g>
+</svg>

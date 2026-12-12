@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="279.63" height="254.00" viewBox="0 0 279.63 254.00">
+  <polygon fill="#dfece5" points="25.000,227.000 70.726,147.800 157.365,185.316 162.178,227.000"/>
+  <g fill="none" stroke="#202e2a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="139.315,29.000 25.000,227.000 253.631,227.000 139.315,29.000"/>
+    <polyline points="139.315,29.000 162.178,227.000"/>
+    <polyline points="253.631,227.000 70.726,147.800"/>
+    <polyline points="25.000,227.000 185.041,108.200"/>
+  </g>
+  <g fill="#15201a">
+    <circle cx="139.315" cy="29.000" r="2.15"/>
+    <circle cx="25.000" cy="227.000" r="2.15"/>
+    <circle cx="253.631" cy="227.000" r="2.15"/>
+    <circle cx="162.178" cy="227.000" r="2.15"/>
+    <circle cx="185.041" cy="108.200" r="2.15"/>
+    <circle cx="70.726" cy="147.800" r="2.15"/>
+    <circle cx="157.365" cy="185.316" r="2.15"/>
+    <circle cx="109.232" cy="164.474" r="2.15"/>
+    <circle cx="151.349" cy="133.211" r="2.15"/>
+  </g>
+  <g font-family="Georgia, Times New Roman, serif" font-size="18" font-style="italic" text-anchor="middle" fill="#15201a" stroke="white" stroke-width="2.8" paint-order="stroke">
+    <text x="139.315" y="21.000">A</text>
+    <text x="15.000" y="239.000">B</text>
+    <text x="263.631" y="239.000">C</text>
+    <text x="162.178" y="245.000">D</text>
+    <text x="197.041" y="109.200">E</text>
+    <text x="59.726" y="147.800">F</text>
+    <text x="168.365" y="187.316">P</text>
+    <text x="96.232" y="166.474">Q</text>
+    <text x="139.349" y="128.211">R</text>
+  </g>
+</svg>
